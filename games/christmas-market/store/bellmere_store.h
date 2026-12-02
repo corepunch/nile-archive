@@ -3,14 +3,14 @@
 #include <stdint.h>
 
 void bellmere_store_start(void);
-bool bellmere_store_owns(int32_t sku);
+bool bellmere_store_owns(void);
 int32_t bellmere_store_balance(void);
 bool bellmere_store_spend(void);
 void bellmere_store_offer(int32_t sku, const char *const *labels);
 
 static int lbellmere_store_owns(lua_State *state)
 {
-    lua_pushboolean(state, bellmere_store_owns((int32_t)luaL_checkinteger(state, 1)));
+    lua_pushboolean(state, bellmere_store_owns());
     return 1;
 }
 

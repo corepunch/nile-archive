@@ -1206,8 +1206,11 @@ msgid "The App Store is unavailable. Try again later."
 msgstr "App Store недоступен. Попробуй позже."
 
 #: games/christmas-market/lua/purchases.lua
-msgid "Unlock this chapter and its 20 winter wishes."
-msgstr "Открой эту главу и её 20 зимних желаний."
+msgid "Unlock the full campaign"
+msgstr "Открыть всю кампанию"
+
+msgid "Get all 80 remaining winter wishes through Christmas."
+msgstr "Откройте все 80 оставшихся уровней, включая Рождество."
 
 #: games/christmas-market/lua/purchases.lua
 #, lua-format

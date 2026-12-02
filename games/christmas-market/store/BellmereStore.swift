@@ -2,14 +2,9 @@ import Foundation
 import StoreKit
 import UIKit
 
-private let chapters = [
-    "com.corepunch.christmasmarket.free.advent2",
-    "com.corepunch.christmasmarket.free.advent3",
-    "com.corepunch.christmasmarket.free.advent4",
-    "com.corepunch.christmasmarket.free.christmas"
-]
+private let campaignProduct = "com.corepunch.christmasmarket.free.campaign"
 private let movesProduct = "com.corepunch.christmasmarket.free.moves-pack"
-private let products = chapters + [movesProduct]
+private let products = [campaignProduct, movesProduct]
 private let movesPerPack = 3
 
 private final class BellmereStore {
@@ -21,7 +16,7 @@ private final class BellmereStore {
     }
 
     private let lock = NSLock()
-    private var owned = Set<String>()
+    private var campaignOwned = false
     private var cachedStock: Stock?
     private var updates: Task<Void, Never>?
     private var busy = false
@@ -72,15 +67,15 @@ private final class BellmereStore {
         }
     }
 
-    func owns(_ product: String) -> Bool {
+    func ownsCampaign() -> Bool {
         lock.lock()
         defer { lock.unlock() }
-        return owned.contains(product)
+        return campaignOwned
     }
 
-    private func replaceEntitlements(_ products: Set<String>) {
+    private func setCampaignOwned(_ owned: Bool) {
         lock.lock()
-        owned = products
+        campaignOwned = owned
         lock.unlock()
     }
 
@@ -106,13 +101,14 @@ private final class BellmereStore {
 
     @MainActor
     func refresh() async {
-        var active = Set<String>()
+        var active = false
         for await result in Transaction.currentEntitlements {
-            if case .verified(let transaction) = result, chapters.contains(transaction.productID) {
-                active.insert(transaction.productID)
+            if case .verified(let transaction) = result, transaction.productID == campaignProduct {
+                active = true
+                break
             }
         }
-        replaceEntitlements(active)
+        setCampaignOwned(active)
     }
 
     @MainActor
@@ -124,7 +120,7 @@ private final class BellmereStore {
                 }
                 return true
             }) else { return false }
-        } else if chapters.contains(transaction.productID) {
+        } else if transaction.productID == campaignProduct {
             await refresh()
         } else {
             return false
@@ -144,7 +140,7 @@ private final class BellmereStore {
             return
         }
         await refresh()
-        if productID != movesProduct, owns(productID) { busy = false; return }
+        if productID == campaignProduct, ownsCampaign() { busy = false; return }
         let product = (try? await Product.products(for: [productID]))?.first
         guard presenter.viewIfLoaded?.window != nil,
               presenter.presentedViewController == nil else { busy = false; return }
@@ -171,7 +167,7 @@ private final class BellmereStore {
                 }
             })
         }
-        if productID != movesProduct {
+        if productID == campaignProduct {
             alert.addAction(UIAlertAction(title: labels[2], style: .default) { _ in
                 Task {
                     defer { self.busy = false }
@@ -188,7 +184,7 @@ private final class BellmereStore {
         do {
             try await AppStore.sync()
             await refresh()
-            let hasPurchases = chapters.contains(where: owns)
+            let hasPurchases = ownsCampaign()
             notice(labels[2], labels[hasPurchases ? 6 : 7], labels[3], on: presenter)
         } catch {
             notice(labels[2], labels[4], labels[3], on: presenter)
@@ -218,9 +214,7 @@ private final class BellmereStore {
 func storeStart() { Task { @MainActor in BellmereStore.shared.start() } }
 
 @_cdecl("bellmere_store_owns")
-func storeOwns(_ sku: Int32) -> Bool {
-    chapters.indices.contains(Int(sku) - 1) && BellmereStore.shared.owns(chapters[Int(sku) - 1])
-}
+func storeOwns() -> Bool { BellmereStore.shared.ownsCampaign() }
 
 @_cdecl("bellmere_store_balance")
 func storeBalance() -> Int32 { BellmereStore.shared.balance() }

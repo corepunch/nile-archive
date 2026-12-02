@@ -3,6 +3,7 @@ if not available then return {} end
 
 local tr = require("l10n").tr
 local restore_label = tr("Restore purchases")
+local campaign_sku, booster_sku = 1, 2
 
 local function offer(sku, title, detail)
     store.offer(sku, {title, detail, restore_label, tr("Close"),
@@ -17,12 +18,11 @@ return {
         assert(rules.LEVELS % #epochs == 0 and #epochs == 5)
         R.purchases = {
             can_play = function(level)
-                local sku = level // levels_per_epoch
-                return sku == 0 or store.owns(sku)
+                return level < levels_per_epoch or store.owns()
             end,
-            offer_level = function(level)
-                local sku = level // levels_per_epoch
-                offer(sku, epochs[sku + 1], tr("Unlock this chapter and its 20 winter wishes."))
+            offer_level = function()
+                offer(campaign_sku, tr("Unlock the full campaign"),
+                    tr("Get all 80 remaining winter wishes through Christmas."))
             end,
             restore_label = restore_label,
             restore = function() offer(0, restore_label, "") end,
@@ -33,7 +33,7 @@ return {
             end,
             use_or_offer_booster = function()
                 if store.balance() > 0 then return store.spend() end
-                offer(5, tr("Move boosters"), tr("Get three boosters. Each adds five moves to a wish when you run out."))
+                offer(booster_sku, tr("Move boosters"), tr("Get three boosters. Each adds five moves to a wish when you run out."))
                 return false
             end,
         }
