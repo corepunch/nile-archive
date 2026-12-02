@@ -111,7 +111,7 @@ private final class BellmereStore {
         if case .verified(let app) = try? await AppTransaction.shared {
             // iOS reports the original build number. Test purchases use ordinary StoreKit products.
             previousOwner = app.environment == .production &&
-                app.originalAppVersion.compare("10000", options: .numeric) == .orderedAscending
+                app.originalAppVersion.compare("9000", options: .numeric) == .orderedAscending
         }
         var active = Set<String>()
         for await result in Transaction.currentEntitlements {

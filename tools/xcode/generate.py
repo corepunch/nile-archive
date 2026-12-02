@@ -278,7 +278,7 @@ def generate(game, output, unsigned=True, bundle_id=None, team=None, settings_fr
                             CODE_SIGN_ENTITLEMENTS='$(PROJECT_FILE_PATH)/Generated/macos.entitlements')
             write(bundle / 'Generated/macos.entitlements', plistlib.dumps({'com.apple.security.app-sandbox': True}).decode())
         if ipad and store_source:
-            settings.update(SWIFT_VERSION='5.0', MARKETING_VERSION='1.1.0', CURRENT_PROJECT_VERSION='10000',
+            settings.update(SWIFT_VERSION='5.0', MARKETING_VERSION='1.1.0', CURRENT_PROJECT_VERSION='9000',
                             GCC_PREPROCESSOR_DEFINITIONS=['$(inherited)', 'BELLMERE_STORE=1'])
         if team:
             settings['DEVELOPMENT_TEAM'] = team
