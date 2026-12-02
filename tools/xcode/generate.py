@@ -34,7 +34,7 @@ ENGINE_SOURCE_DIRS = {'haptic_platform': 'engine/src/platform', 'gamecenter_plat
 
 GAMES = {
     # home: the shorter name under the icon on the home screen, when name is too long for it.
-    'christmas-market': dict(name='Christmas at Bellmere', home='Bellmere', bundle='com.corepunch.christmasmarket', device='iphone', orientations=('Portrait', 'PortraitUpsideDown')),
+    'christmas-market': dict(name='Christmas at Bellmere', home='Bellmere', bundle='com.corepunch.christmasmarket', ios_bundle='com.corepunch.christmasmarket.free', device='iphone', orientations=('Portrait', 'PortraitUpsideDown')),
     # Preserve the published bundle identity so Emergency updates installed copies.
     'emergency': dict(name='Emergency', bundle='com.corepunch.volcano', device='ipad', orientations=('LandscapeLeft', 'LandscapeRight')),
     # device: the iOS target - 'ipad' (device family 2) or 'iphone' (family 1)
@@ -186,6 +186,7 @@ def scheme(path, project_name, game, name, target):
 def generate(game, output, unsigned=True, bundle_id=None, team=None, settings_from=None, home=None):
     """home: the folder the project is meant to live in (paths are relative to it); default games/<game>."""
     meta = GAMES[game]
+    ios_bundle_id = bundle_id or meta.get('ios_bundle', meta['bundle'])
     bundle_id = bundle_id or meta['bundle']
     output = output.resolve()
     output.mkdir(parents=True, exist_ok=True)
@@ -278,7 +279,8 @@ def generate(game, output, unsigned=True, bundle_id=None, team=None, settings_fr
                             CODE_SIGN_ENTITLEMENTS='$(PROJECT_FILE_PATH)/Generated/macos.entitlements')
             write(bundle / 'Generated/macos.entitlements', plistlib.dumps({'com.apple.security.app-sandbox': True}).decode())
         if ipad and store_source:
-            settings.update(SWIFT_VERSION='5.0', MARKETING_VERSION='1.1.0', CURRENT_PROJECT_VERSION='9000',
+            settings.update(SWIFT_VERSION='5.0', MARKETING_VERSION='1.0.0', CURRENT_PROJECT_VERSION='1',
+                            PRODUCT_BUNDLE_IDENTIFIER=ios_bundle_id,
                             GCC_PREPROCESSOR_DEFINITIONS=['$(inherited)', 'BELLMERE_STORE=1'])
         if team:
             settings['DEVELOPMENT_TEAM'] = team
