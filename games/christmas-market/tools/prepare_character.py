@@ -10,7 +10,7 @@ def main():
     with Image.open(ROOT / 'art/menu/lantern-lane.png') as menu:
         menu.convert('RGB').save(ROOT / 'data/menu/lantern-lane.jpg', quality=91, optimize=True)
 
-    master = Image.open(ROOT / 'art/winter-lantern-icon.png')
+    master = Image.open(ROOT / 'art/tinsel-fair-portrait-icon.png')
     assert master.width == master.height, 'App icon must be square'
     assert master.mode == 'RGB', 'App icon must be fully opaque'
     icon = master.resize((1024, 1024), Image.Resampling.LANCZOS)

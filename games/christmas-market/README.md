@@ -26,7 +26,7 @@ Direction: snow-covered timber and cream plaster, evergreen garlands, red ribbon
 
 The original transparent building atlas and the labeled reference sheet are preserved in `art/`. Built-in ImageGen produced the artwork. Exact generation prompts are in `art/prompts.json` and `art/reference-sheet-prompt.txt`.
 
-The supplied portrait is now the identity reference for Noelle, the main character (`art/noelle-reference.jpg`). Her transparent cutout is used in dialogue. Her [portrait app icon](art/app-icon-1024.png) is installed in the iOS/macOS `AppIcon` catalogue; its opaque square master leaves corner masking to the OS. `python3 games/christmas-market/tools/prepare_character.py` reproduces the portrait resize and all icon sizes. Built-in ImageGen prompts are in `art/character-and-icon-prompts.json`.
+Noelle's [dialogue portrait](data/story/characters/noelle.png) is the likeness reference for her [portrait app icon](art/app-icon-1024.png). The iOS and macOS `AppIcon` catalogue uses one opaque square master, and the OS applies its corner mask. Run `python3 games/christmas-market/tools/prepare_character.py` to export the icon sizes. The [ImageGen prompt](art/tinsel-fair-portrait-icon-prompt.txt) records both references.
 
 Building cards center a large preview of the project above its description,
 with the price or shortfall beside the board reward. The card and its contents

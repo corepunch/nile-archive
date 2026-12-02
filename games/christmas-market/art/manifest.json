@@ -110,7 +110,8 @@
     "art/menu/lantern-lane-prompt.txt",
     "art/market-goods/lantern-lane-goods-prompt.txt",
     "art/lantern-lane-cast-prompt.txt",
-    "art/winter-lantern-icon-prompt.txt"
+    "art/winter-lantern-icon-prompt.txt",
+    "art/tinsel-fair-portrait-icon-prompt.txt"
   ],
   "states": [
     "normal",
