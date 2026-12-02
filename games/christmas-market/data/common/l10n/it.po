@@ -1177,6 +1177,51 @@ msgstr "Fabbricante di giocattoli"
 msgid "Tree seller"
 msgstr "Venditore di alberi"
 
+#: games/christmas-market/lua/purchases.lua
+msgid "Close"
+msgstr "Chiudi"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get 3 move boosters"
+msgstr "Ottieni 3 bonus mosse"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get three boosters. Each adds five moves to a wish when you run out."
+msgstr "Ottieni tre bonus. Ognuno aggiunge cinque mosse quando le esaurisci."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Move boosters"
+msgstr "Bonus mosse"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "No chapter purchases to restore."
+msgstr "Nessun acquisto di capitoli da ripristinare."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Restore purchases"
+msgstr "Ripristina acquisti"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "The App Store is unavailable. Try again later."
+msgstr "L’App Store non è disponibile. Riprova più tardi."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Unlock this chapter and its 20 winter wishes."
+msgstr "Sblocca questo capitolo e i suoi 20 desideri d’inverno."
+
+#: games/christmas-market/lua/purchases.lua
+#, lua-format
+msgid "Use +5 moves (%d left)"
+msgstr "Usa +5 mosse (%d rimasti)"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your chapters have been restored."
+msgstr "I tuoi capitoli sono stati ripristinati."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your purchase is awaiting approval."
+msgstr "Il tuo acquisto è in attesa di approvazione."
+
 #. TRANSLATORS: %s is a currency: Tokens, Treats or Materials
 #: games/christmas-market/lua/screens.lua
 #, lua-format

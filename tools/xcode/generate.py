@@ -246,6 +246,12 @@ def generate(game, output, unsigned=True, bundle_id=None, team=None, settings_fr
                     children=[header, api] + engine_lua + engine_data + [sources[n] for n in ENGINE_SOURCES], sourceTree='<group>'),
     ]
 
+    store_source = None
+    if game == 'christmas-market':
+        store_source = project.add('game/store', 'PBXFileReference', path='store/BellmereStore.swift',
+                                   sourceTree='<group>', lastKnownFileType='sourcecode.swift')
+        browse.append(store_source)
+
     browse.append(project.add('group/unity', 'PBXGroup', name='Build unity sources',
                               children=[sources[n] for n in UNITY_SOURCES], sourceTree='<group>'))
 
@@ -271,6 +277,9 @@ def generate(game, output, unsigned=True, bundle_id=None, team=None, settings_fr
                             ENABLE_APP_SANDBOX='YES',
                             CODE_SIGN_ENTITLEMENTS='$(PROJECT_FILE_PATH)/Generated/macos.entitlements')
             write(bundle / 'Generated/macos.entitlements', plistlib.dumps({'com.apple.security.app-sandbox': True}).decode())
+        if ipad and store_source:
+            settings.update(SWIFT_VERSION='5.0', MARKETING_VERSION='1.1.0', CURRENT_PROJECT_VERSION='10000',
+                            GCC_PREPROCESSOR_DEFINITIONS=['$(inherited)', 'BELLMERE_STORE=1'])
         if team:
             settings['DEVELOPMENT_TEAM'] = team
         configs = project.configurations(name, settings)
@@ -308,6 +317,8 @@ def generate(game, output, unsigned=True, bundle_id=None, team=None, settings_fr
             if filename == 'u_lua':
                 fields['settings'] = {'COMPILER_FLAGS': '-Wno-unused-function'}
             build_files.append(project.add(f'{name}/{filename}.c', 'PBXBuildFile', **fields))
+        if ipad and store_source:
+            build_files.append(project.add(f'{name}/store', 'PBXBuildFile', fileRef=store_source))
         compile_phase = project.add(name + '/sources', 'PBXSourcesBuildPhase', buildActionMask=2147483647,
                                     files=build_files, runOnlyForDeploymentPostprocessing=0)
         frameworks = (['UIKit', 'Foundation', 'CoreGraphics', 'QuartzCore', 'OpenGLES', 'Security', 'UniformTypeIdentifiers', 'AudioToolbox', 'CoreHaptics', 'GameKit', 'StoreKit']

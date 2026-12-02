@@ -21,6 +21,10 @@ static bool test_rules_active;
 #include <string.h>
 #include <limits.h>
 
+#if BELLMERE_STORE
+#include "../../games/christmas-market/store/bellmere_store.h"
+#endif
+
 static lua_State *L;
 static app_desc desc;
 
@@ -135,6 +139,9 @@ void script_open(const char *dir)
     open_libs();
     script_modules_open(L, dir);
     api_open(L);
+#if BELLMERE_STORE
+    bellmere_store_open(L);
+#endif
     /* the engine's own Lua, from the engine's resource directory, runs before main.lua */
     static const struct { const char *file, *module; } files[] = {
         {"lua/l10n.lua", "l10n"},   /* first: the others' words resolve as they load */

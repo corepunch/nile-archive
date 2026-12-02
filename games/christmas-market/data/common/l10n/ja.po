@@ -1177,6 +1177,51 @@ msgstr "おもちゃ職人"
 msgid "Tree seller"
 msgstr "ツリー売り"
 
+#: games/christmas-market/lua/purchases.lua
+msgid "Close"
+msgstr "閉じる"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get 3 move boosters"
+msgstr "手数ブースターを3個入手"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get three boosters. Each adds five moves to a wish when you run out."
+msgstr "ブースターを3個入手できます。手数がなくなったとき、1個で手数を5追加できます。"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Move boosters"
+msgstr "手数ブースター"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "No chapter purchases to restore."
+msgstr "復元できる章がありません。"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Restore purchases"
+msgstr "買った章を復元"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "The App Store is unavailable. Try again later."
+msgstr "App Storeを利用できません。後でもう一度お試しください。"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Unlock this chapter and its 20 winter wishes."
+msgstr "この章と20の冬の願いをアンロックします。"
+
+#: games/christmas-market/lua/purchases.lua
+#, lua-format
+msgid "Use +5 moves (%d left)"
+msgstr "手数を5追加（残り%d個）"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your chapters have been restored."
+msgstr "買った章を復元しました。"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your purchase is awaiting approval."
+msgstr "お買い上げの手続き中です。"
+
 #. TRANSLATORS: %s is a currency: Tokens, Treats or Materials
 #: games/christmas-market/lua/screens.lua
 #, lua-format
