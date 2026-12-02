@@ -20,6 +20,7 @@ rules("christmas_story")
 rules("upgrades")
 rules("christmas_leaderboard")
 rules("rating")
+rules("tinsel_fair_purchases", "tests/fixtures/tinsel-fair-purchases")
 smoke(nil, nil, "quick")   -- CI's one quick gameplay smoke
 smoke("--lua tests/fixtures/portrait-menu;games/christmas-market/lua;.", "portrait-menu")
 smoke("--lua tests/fixtures/portrait-menu;games/christmas-market/lua;. --returning --size 390x844 --safe-area 0,47,0,34", "portrait-menu-returning")
@@ -34,6 +35,11 @@ smoke("--campaign --size 240x450", "campaign")   -- same logical phone layout, f
 shot("main-menu", "480x900", "--main-menu")
 shot("main-menu-phone", "390x844", "--main-menu --safe-area 0,47,0,34")
 shot("main-menu-settings", "390x844", "--main-menu --dialog pause --safe-area 0,47,0,34")
+local lane_phone = " --safe-area 0,47,0,34"
+shot("lantern-lane-menu", "390x844", "--main-menu" .. lane_phone)
+shot("lantern-lane-board", "390x844", "--level 2 --frames 60" .. lane_phone)
+shot("lantern-lane-store", "390x844", "--dialog store --frames 30" .. lane_phone)
+shot("lantern-lane-cast", "390x844", "--dialog intro --frames 180" .. lane_phone)
 shot("first-launch", "480x900", "")
 shot("first-launch-phone", "390x844", "--safe-area 0,47,0,34")
 shot("market", "480x900", "--showcase")
@@ -260,6 +266,10 @@ shot("balance-window-lights-phone", "390x844", "--level 3 --frames 6 --safe-area
 
 -- Store captures use the 2× macOS backing scale. See docs/APP_STORE_SCREENSHOTS.md.
 if getenv("APP_STORE_SHOTS") == "1" then
+    shot("app-review-purchases", "660x1434", "--dialog store --frames 30 --safe-area 0,93,0,51")
+    shot("app-store-tinsel-cast", "660x1434", "--dialog intro --frames 180 --safe-area 0,93,0,51")
+    shot("app-store-tinsel-build", "660x1434",
+        "--lua tests/fixtures/app-store-town;games/christmas-market/lua;. --purchase-card 19 --frames 35 --safe-area 0,93,0,51")
     local town = "--lua tests/fixtures/app-store-town;games/christmas-market/lua;. --frames 45 --town-scene "
     for _, device in ipairs{
         {"iphone", "660x1434", "0,93,0,51"},

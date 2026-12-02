@@ -1,0 +1,38 @@
+{
+  "products": [
+    {
+      "type": "NON_CONSUMABLE",
+      "referenceName": "Full Campaign",
+      "productId": "com.corepunch.tinselfair.campaign",
+      "localizations": [
+        {
+          "locale": "en-US",
+          "name": "Full Campaign",
+          "description": "Unlock the remaining 80 winter wishes."
+        },
+        {
+          "locale": "de-DE",
+          "name": "Vollständige Kampagne",
+          "description": "Schalte die übrigen 80 Winterwünsche frei."
+        }
+      ]
+    },
+    {
+      "type": "CONSUMABLE",
+      "referenceName": "Three Move Boosters",
+      "productId": "com.corepunch.tinselfair.moves_pack",
+      "localizations": [
+        {
+          "locale": "en-US",
+          "name": "Three Move Boosters",
+          "description": "Get three boosters worth five moves each."
+        },
+        {
+          "locale": "de-DE",
+          "name": "Drei Zug-Booster",
+          "description": "Drei Booster für jeweils fünf weitere Züge."
+        }
+      ]
+    }
+  ]
+}

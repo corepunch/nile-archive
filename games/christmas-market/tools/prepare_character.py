@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Resize the supplied-character cutout and single authored app-icon master."""
+"""Export the main menu backdrop and the iOS and macOS app icons."""
 import json
 from pathlib import Path
 from PIL import Image
@@ -7,12 +7,10 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 
 def main():
-    portrait = Image.open(ROOT / 'art/noelle.png').convert('RGBA')
-    portrait_path = ROOT / 'data/story/characters/noelle.png'
-    portrait_path.parent.mkdir(parents=True, exist_ok=True)
-    portrait.resize((320, 480), Image.Resampling.LANCZOS).save(portrait_path)
+    with Image.open(ROOT / 'art/menu/lantern-lane.png') as menu:
+        menu.convert('RGB').save(ROOT / 'data/menu/lantern-lane.jpg', quality=91, optimize=True)
 
-    master = Image.open(ROOT / 'art/app-icon-source.png')
+    master = Image.open(ROOT / 'art/winter-lantern-icon.png')
     assert master.width == master.height, 'App icon must be square'
     assert master.mode == 'RGB', 'App icon must be fully opaque'
     icon = master.resize((1024, 1024), Image.Resampling.LANCZOS)

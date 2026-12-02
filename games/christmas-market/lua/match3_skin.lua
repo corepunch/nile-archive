@@ -9,7 +9,7 @@ return {
         ["booster-plus-icon"]={0.4986646,0.5003072},
         ["booster-shield-icon"]={0.5023374,0.4785617},
         ["booster-star-icon"]={0.5003707,0.4961590},
-        ["market-10"]={0.4994015,0.5035466},
+        ["market-10"]={0.4978889,0.5036745},
         ["market-5"]={0.5039062,0.4960938},
     },
     images={
@@ -22,7 +22,6 @@ return {
         ["kind-3"]="festive-3",
         ["kind-4"]="festive-4",
         ["kind-5"]="festive-5",
-        ["market-1"]="festive-3",
         ["scene-1"]="background",
         ["scene-2"]="background",
     },

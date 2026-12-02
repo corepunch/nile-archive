@@ -2,6 +2,7 @@
 
 | Listing | iPhone, 1320 × 2868 |
 | --- | --- |
+| Tinsel Fair | [Five captioned screenshots](../games/christmas-market/docs/screenshots/app-store/tinsel-fair/) |
 | Christmas at Bellmere | [Five screenshots](../games/christmas-market/docs/screenshots/app-store/iphone/) |
 | Relic Rush - Uncover Mysteries | [Five screenshots](../games/relic-rush/docs/screenshots/app-store/iphone/) |
 
@@ -9,6 +10,23 @@ These match-3 games target iPhone. The [Bellmere iPad gallery](../games/christma
 records the earlier universal build.
 
 Both galleries open on a decorated town and show two line gems clearing a row and column. Bellmere features the Christmas tree square, the winter fair and the letter puzzle. Relic Rush features the coastal harbor, the temple gardens and the jewel pack. Both end with a rainbow gem lighting up the matching pieces before they break.
+
+Tinsel Fair opens with the finished market, then shows where construction
+resources come from, introduces Noelle and her neighbors, and shows the tree's
+construction card. The last screenshot states how many puzzles are free and
+how to unlock the rest. The character artwork comes from the game's story
+portraits. Every card contains an actual game capture.
+
+To reproduce the Tinsel Fair gallery from the repository root on a Mac with a
+2× display, capture the named scenes and compose the cards:
+
+```sh
+make build/test/christmas-market
+APP_STORE_SHOTS=1 build/test/christmas-market \
+  'shot app-store-iphone-01' 'shot app-store-iphone-02' 'shot app-store-iphone-05' \
+  'shot app-store-tinsel-'
+python3 games/christmas-market/tools/prepare_store_gallery.py
+```
 
 ## Capture and export
 

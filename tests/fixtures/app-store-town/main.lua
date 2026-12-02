@@ -6,6 +6,11 @@ local init = desc.init
 
 function desc.init()
     init()
+    if app.arg("purchase-card") then
+        local project = assert(R.buildings[R.inspect + 1], "unknown purchase card")
+        R.prog.wallet = project.cost + purse(180, 90, 130, R.prog.level)
+        return
+    end
     local scene = assert(scenes[app.arg("town-scene")], "unknown App Store town scene")
     local c = R.island
     c.count, c.open = 0, (1 << island.ISLAND_ZONES) - 1

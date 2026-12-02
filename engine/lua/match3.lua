@@ -600,10 +600,11 @@ function E.guide_form(copy, guide_icon)
     })
 end
 
-function E.pause_form(guide_label, quit_label, leaderboard_label, menu_label, privacy_link, story, rate_link)
+function E.pause_form(guide_label, quit_label, leaderboard_label, menu_label, privacy_link, story, rate_link, purchase_label)
     -- The optional links close the column: a nil between children would end it.
     local links = {}
     if rate_link then links[#links + 1] = N.button {id="rate",text=tr("RATE THE GAME"),height=32,role="link",em=20} end
+    if purchase_label then links[#links + 1] = N.button {id="purchases",text=purchase_label,height=32,role="link",em=20} end
     if privacy_link then links[#links + 1] = N.button {id="privacy",text=tr("PRIVACY POLICY"),height=32,role="link",em=18} end
     return ui.form{
         root=N.column {panel=true,
@@ -623,7 +624,7 @@ function E.pause_form(guide_label, quit_label, leaderboard_label, menu_label, pr
                 N.button {id="guide",text=guide_label,height=32,grow=1,role="link",em=20},
                 menu_label and N.button {id="menu",text=menu_label,height=32,grow=1,role="link",em=20,visible_field="in_game"},
             },
-            links[1], links[2],
+            table.unpack(links),
         },
         bindings={{id="sound",field="sound",type="boolean"},{id="motion",field="reduced_motion",type="boolean"},
             story and {id="story",field="story",type="boolean"} or nil},
@@ -2263,6 +2264,14 @@ function E.new(config)
         end
         R.idle_time = 0
         return shuffled
+    end
+
+    function R.continue_after_loss(moves)
+        R.g.moves = moves
+        local shuffled, from = rules.game_check_end(R.g)
+        R.selected, R.tool, R.hint_a, R.hint_b = -1, -1, -1, -1
+        R.overlay, R.idle_time = R.OV_NONE, 0
+        if shuffled then animate_shuffle(from) end
     end
 
     function R.idle_hint_age()

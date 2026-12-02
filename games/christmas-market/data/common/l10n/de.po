@@ -1093,16 +1093,16 @@ msgid "Baker"
 msgstr "Bäckerin"
 
 #: games/christmas-market/lua/narrative.lua
-msgid "Bellmere glassblower"
-msgstr "Glasbläserin aus Bellmere"
-
-#: games/christmas-market/lua/narrative.lua
 msgid "Christmas market keeper"
 msgstr "Marktleiterin"
 
 #: games/christmas-market/lua/narrative.lua
 msgid "Fisherman, Lakeside smokehouse"
 msgstr "Fischer, Räucherhütte am See"
+
+#: games/christmas-market/lua/narrative.lua
+msgid "Glassblower"
+msgstr "Glasbläserin"
 
 #: games/christmas-market/lua/narrative.lua
 msgid "Henrik Strand"
@@ -1172,6 +1172,63 @@ msgstr "Spielzeugmacher"
 #: games/christmas-market/lua/narrative.lua
 msgid "Tree seller"
 msgstr "Baumverkäufer"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Close"
+msgstr "Schließen"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Full campaign unlocked"
+msgstr "Kampagne freigeschaltet"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get 3 move boosters"
+msgstr "3 Zugboni holen"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get all 80 remaining winter wishes through Christmas."
+msgstr "Spiele alle 80 verbleibenden Winterwünsche bis Weihnachten."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get three boosters. Each adds five moves to a wish when you run out."
+msgstr "Hol dir drei Zugboni. Jeder gibt dir fünf weitere Züge, wenn du keine mehr hast."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Move boosters"
+msgstr "Zugboni"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "No campaign purchase to restore."
+msgstr "Kein Kampagnenkauf zum Wiederherstellen."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Purchases"
+msgstr "Käufe"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Restore purchases"
+msgstr "Käufe wiederherstellen"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "The App Store is unavailable. Try again later."
+msgstr "Der App Store ist nicht verfügbar. Versuch es später erneut."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Unlock the full campaign"
+msgstr "Kampagne freischalten"
+
+#: games/christmas-market/lua/purchases.lua
+#, lua-format
+msgid "Use +5 moves (%d left)"
+msgstr "+5 Züge nutzen (noch %d)"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your full campaign has been restored."
+msgstr "Deine vollständige Kampagne wurde wiederhergestellt."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your purchase is awaiting approval."
+msgstr "Dein Kauf wartet auf Genehmigung."
 
 #. TRANSLATORS: %s is a currency: Tokens, Treats or Materials
 #: games/christmas-market/lua/screens.lua

@@ -125,7 +125,7 @@ flakes still.
 
 `make run-christmas-market` launches the native draft. `--showcase` previews the
 campaign buildings, `--level 4` previews a Christmas puzzle, and `--opening-town`
-shows Rosa's stall. The game has an independent `christmas-market` save namespace.
+shows Rosa's stall. The game has an independent `tinsel-fair` save namespace.
 Native macOS and iOS project files are included.
 
 The build shop and Winter Wishes scroll continuously. Swipe inside either list or
@@ -170,6 +170,30 @@ smoke uses real input for a win, construction, building pickup and movement,
 decoration shopping, replay and the next level. The campaign smoke prepares
 each board and the wallet for one real winning move, then drives Collect,
 region opening, construction and Play through the completion screen.
+
+## iOS purchases
+
+The first 20 wishes are free. Full Campaign permanently unlocks the remaining
+80. It leaves board progression and construction requirements in place.
+One complimentary move booster comes with a fresh installation. Each booster
+adds five moves to the current attempt when it runs out. Players can keep
+retrying for free. Tokens, Treats, and Materials come from play and fund market
+construction.
+
+| Product | Type | US base price | Product ID |
+| --- | --- | --- | --- |
+| Full Campaign | Non-consumable | $1.99 | `com.corepunch.tinselfair.campaign` |
+| Three Move Boosters | Consumable | $0.99 | `com.corepunch.tinselfair.moves_pack` |
+
+Settings → Purchases offers both products and restores Full Campaign. The
+out-of-moves dialog also offers boosters. Unused boosters stay on the device
+across relaunches. Deleting the app clears the local consumable stock.
+
+Use [the StoreKit configuration](store/TinselFair.storekit) for local checkout
+tests. For App Store Connect sandbox, run a signed iPhone build or TestFlight
+build with the scheme's StoreKit Configuration set to None. Check the wish
+21 gate, purchase and restore Full Campaign, spend the free booster, and buy
+and spend the three-pack. Relaunch to check the remaining booster balance.
 
 ## Languages
 

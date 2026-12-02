@@ -539,11 +539,12 @@ function D.bind(R, W)
                 island_with(2); R.on_island = true
                 R.island_focus(R.island.items[2].pos, .8)
                 R.town:say(1, R.building_words(1))
+            elseif a == "store" and app.arg("headless") and R.purchases then R.overlay = R.OV_PURCHASES
             elseif a == "leaderboard" then R.overlay = R.OV_PAUSE; R.open_leaderboard()   -- from Settings; --gamecenter-demo adds rivals
             else
                 R.overlay = a == "guide" and R.OV_GUIDE or a == "pause" and R.OV_PAUSE or a == "failed" and R.OV_FAILED
                     or a == "confirm" and R.OV_CONFIRM or a == "complete" and R.OV_COMPLETE or R.OV_FINALE
-                if R.overlay == R.OV_FAILED then R.on_island, R.g.lost = false, true end
+                if R.overlay == R.OV_FAILED then R.on_island, R.g.lost, R.g.moves = false, true, 0 end
                 if R.overlay == R.OV_FINALE or R.overlay == R.OV_COMPLETE then island_with(WONDERS); R.prog.level = LEVELS; R.on_island = true end
             end
         end

@@ -1093,16 +1093,16 @@ msgid "Baker"
 msgstr "面包师"
 
 #: games/christmas-market/lua/narrative.lua
-msgid "Bellmere glassblower"
-msgstr "贝尔米尔的玻璃匠"
-
-#: games/christmas-market/lua/narrative.lua
 msgid "Christmas market keeper"
 msgstr "圣诞集市主人"
 
 #: games/christmas-market/lua/narrative.lua
 msgid "Fisherman, Lakeside smokehouse"
 msgstr "渔夫，湖畔熏制坊"
+
+#: games/christmas-market/lua/narrative.lua
+msgid "Glassblower"
+msgstr "玻璃匠"
 
 #: games/christmas-market/lua/narrative.lua
 msgid "Henrik Strand"
@@ -1172,6 +1172,63 @@ msgstr "玩具匠"
 #: games/christmas-market/lua/narrative.lua
 msgid "Tree seller"
 msgstr "卖树人"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Close"
+msgstr "关闭"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Full campaign unlocked"
+msgstr "已解锁全部关卡"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get 3 move boosters"
+msgstr "获取 3 个步数道具"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get all 80 remaining winter wishes through Christmas."
+msgstr "解锁剩余 80 个冬日心愿，一直玩到圣诞节。"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get three boosters. Each adds five moves to a wish when you run out."
+msgstr "获得三个道具。步数用完时，每个道具可以增加五步。"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Move boosters"
+msgstr "步数道具"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "No campaign purchase to restore."
+msgstr "没有可恢复的购买记录。"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Purchases"
+msgstr "购买"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Restore purchases"
+msgstr "恢复购买"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "The App Store is unavailable. Try again later."
+msgstr "App Store 暂不可用。请过一会再试。"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Unlock the full campaign"
+msgstr "解锁全部关卡"
+
+#: games/christmas-market/lua/purchases.lua
+#, lua-format
+msgid "Use +5 moves (%d left)"
+msgstr "使用 +5 步（剩余 %d 个）"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your full campaign has been restored."
+msgstr "已恢复全部关卡。"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your purchase is awaiting approval."
+msgstr "你的购买正在等待批准。"
 
 #. TRANSLATORS: %s is a currency: Tokens, Treats or Materials
 #: games/christmas-market/lua/screens.lua

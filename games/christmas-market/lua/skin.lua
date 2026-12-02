@@ -40,11 +40,11 @@ return ui.skin{
         ink = "#3E311D",
         ink_shadow = "#1F2318B8",
         button_shadow = "#111D37B8",
-        moves_face = "#164630",
-        moves_glow = "#2C7850",
+        moves_face = "#27345F",
+        moves_glow = "#5969AB",
         moves_low = "#80181E",
         moves_low_glow = "#C43434",
-        board_face = "#294737",
+        board_face = "#2C304E",
     },
 
     -- Every palette shares a dark rim and a drop shadow cast by the rimmed silhouette.
@@ -52,8 +52,8 @@ return ui.skin{
         base = {font = "lilita", em = 64, outline = "ink", outline_width = 4, shadow = "ink_shadow", shadow_offset = {0, 5}},
         gold = {extends = "base", fill = "#FFFFDB", fill2 = "#EFA939"},
         cream = {extends = "base", fill = "#FFF9E2", fill2 = "#F4DDA6"},
-        menu_title = {extends = "cream", outline = "#501D26", outline_width = 4, shadow = "#111D37DD", shadow_offset = {0, 7}},
-        menu_subtitle = {extends = "gold", tracking = 8, outline = "#501D26", shadow = "#111D37DD"},
+        menu_title = {extends = "cream", outline = "#27204A", outline_width = 4, shadow = "#111D37DD", shadow_offset = {0, 7}},
+        menu_subtitle = {extends = "gold", tracking = 5, outline = "#27204A", shadow = "#111D37DD"},
         green = {extends = "base", fill = "#C7FFC9", fill2 = "#5BC682"},
         white = {extends = "base", fill = "#FFFFFF", fill2 = "#C4E8DC"},
         price_short = {font = "lilita", em = 64, fill = "#B42A21"},   -- a shop price the wallet cannot cover

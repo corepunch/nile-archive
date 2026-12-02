@@ -155,10 +155,11 @@ These read local extractions under `reference/` (git-ignored; each has a
 | `check_assets.py` | Checks shipped inventory, state coverage and icon exports (`make test-assets`) |
 | `prepare_catalogue.py` | Builds the catalogue around the rendered sprites (`--check` in `make test-assets`) |
 | `prepare_market_goods.py` | Centres the market pieces and boosters against square cells and packs one atlas. Run with `--check` to verify. |
-| `prepare_character.py` | Resizes the character cutout and the app-icon master |
+| `prepare_character.py` | Exports the main menu artwork and native app icons |
 | `prepare_hud.py` | Exports the navigation cells |
 | `prepare_story.py` | Compiles the reviewed story's lines; `--check` detects drift |
 | `prepare_story_cast.py` | Registers the nine supporting story busts (`--check` in `make test-assets`) |
+| `prepare_store_gallery.py` | Composes the captioned Tinsel Fair iPhone gallery from the named App Store captures |
 | `prepare_story_pieces.py` | Fits the six story objects on the chip canvas |
 | **nile-archive** | |
 | `prepare_catalogue.py` | Builds the catalogue around the rendered sprites (after `tools/buildings.py`) |

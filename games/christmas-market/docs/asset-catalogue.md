@@ -877,3 +877,16 @@ The red Moves medallion uses the existing `fx-tablet-glow` and
 `fx-tablet-spark` frames in an amber clockwise trail when 1–5 moves remain
 (`R.vfx_rim_trail`). Reduce Motion keeps the red face steady. Review the
 warning with `build/test/all --suite=christmas-market "shot low-moves"`.
+
+
+## Tinsel Fair launch artwork
+
+| Artwork | Runtime use | Source and registration |
+| --- | --- | --- |
+| Cobalt star lantern | Opaque Home Screen and App Store icon | [ImageGen source](../art/winter-lantern-icon.png) and [prompt](../art/winter-lantern-icon-prompt.txt). Export with `python3 games/christmas-market/tools/prepare_character.py`. |
+| Lantern-lit lane | Title screen behind Play and Settings | [ImageGen source](../art/menu/lantern-lane.png) and [prompt](../art/menu/lantern-lane-prompt.txt). Export to `data/menu/lantern-lane.jpg` with the icon export command. |
+| Market keeper, tree seller, baker and post runner | Noelle, Theo, Agnes and Pip use the refreshed portraits in all speaking and listening slots. Noelle also appears in the HUD. | [ImageGen sheet](../art/lantern-lane-cast.png) and [prompt](../art/lantern-lane-cast-prompt.txt). Register with `python3 games/christmas-market/tools/prepare_story_cast.py`. The crop keeps the source alpha and places the bust on the 320 × 480 dialogue canvas. |
+| Fir, mitten, sun coin, lantern, cocoa mug and bauble | `market-0`, `market-1`, `market-3`, `market-10`, `market-11`, and `market-14` in the pieces atlas. The sun coin also appears in the wallet and the lantern in its unlocked tool slot. Selections use the board's existing animated feedback. | [ImageGen sheet](../art/market-goods/lantern-lane-goods.png), [prompt](../art/market-goods/lantern-lane-goods-prompt.txt), and [registered frame positions](../art/market-goods/registration.json). Run `python3 games/christmas-market/tools/prepare_market_goods.py` and `python3 tools/match3_atlas.py`. |
+| Building scenes | All board backgrounds receive a violet-blue grade defined in `lua/game_config.lua`. | The board compositor applies the tint when it draws the existing background JPEGs in `data/board/backs`. |
+
+Game captures — [Title](screenshots/lantern-lane-menu.jpg) · [Board](screenshots/lantern-lane-board.jpg) · [Portrait](screenshots/lantern-lane-cast.jpg) · [Purchases](screenshots/lantern-lane-store.jpg)

@@ -117,7 +117,7 @@ function G.state()
         intro = nil,
 
         -- overlays and board phases
-        OV_NONE = 0, OV_GUIDE = 1, OV_PAUSE = 2, OV_RESULT = 3, OV_FAILED = 4, OV_WONDER = 5, OV_FINALE = 6, OV_ZONE = 7, OV_SHOP = 8, OV_COMPLETE = 9, OV_CONFIRM = 10, OV_EPOCH = 12,
+        OV_NONE = 0, OV_GUIDE = 1, OV_PAUSE = 2, OV_RESULT = 3, OV_FAILED = 4, OV_WONDER = 5, OV_FINALE = 6, OV_ZONE = 7, OV_SHOP = 8, OV_COMPLETE = 9, OV_CONFIRM = 10, OV_EPOCH = 12, OV_PURCHASES = 13,
         PAL_GOLD = "gold", PAL_CREAM = "cream", PAL_GREEN = "green", PAL_WHITE = "white", PAL_SHORT = "short",   -- text styles in skin.lua
 
         backdrop = nil, scenes = {}, relics = {}, glow = nil,
@@ -715,8 +715,29 @@ function G.bind(R, over)
     local privacy_link = W.app.privacy_url and app.has_https_opener()
     -- The review form on the game's App Store page; --rate shows the link in captures.
     local rate_link = W.app.app_store_id and (app.can_request_review() or app.arg("rate")) and true
+    if R.purchases then
+        local products = R.purchases
+        local form = ui.form(N.column {panel=true,
+            match3.popup_header(products.title, nil, "close"),
+            N.button {id="campaign",text=products.campaign_title,height=48,enabled_field="can_buy_campaign"},
+            N.label {text=products.campaign_detail,em=18,text_style="body",wrap=true},
+            N.button {id="boosters",text=products.booster_title,height=48},
+            N.label {text=products.booster_detail,em=18,text_style="body",wrap=true},
+            N.button {id="restore",text=products.restore_label,height=36,role="link",em=20},
+        })
+        popup(R.OV_PURCHASES, form, {width=396, prepare=function()
+            local owned = products.campaign_owned()
+            form:set("campaign", owned and products.owned_label or products.campaign_title)
+            form.values.can_buy_campaign = not owned
+        end, handle=function(event)
+            if event.id == "campaign" then products.offer_level()
+            elseif event.id == "boosters" then products.offer_boosters()
+            elseif event.id == "restore" then products.restore()
+            else R.overlay = R.OV_PAUSE end
+        end, live=function(event) return event.id ~= "close" end})
+    end
     local pause_form = match3.pause_form(W.pause.guide, W.pause.quit, W.leaderboard and W.pause.leaderboard,
-        W.menu.label, privacy_link, campaign_dialogue, rate_link)
+        W.menu.label, privacy_link, campaign_dialogue, rate_link, R.purchases and R.purchases.title)
     R.pause_form = pause_form
     popup(R.OV_PAUSE, pause_form, {width=396, shift=W.leaderboard and 24 or 0, prepare=function()
         assert(pause_form:push(R))
@@ -738,6 +759,7 @@ function G.bind(R, over)
             R.overlay = R.OV_NONE
             R.open_menu()
         elseif action == "guide" then R.overlay = R.OV_GUIDE
+        elseif action == "purchases" then R.overlay = R.OV_PURCHASES
         elseif action == "privacy" then app.open_https(W.app.privacy_url)
         elseif action == "rate" then app.open_https(rating.url(W.app.app_store_id))
         elseif action == "restart" then R.overlay = R.OV_CONFIRM
@@ -759,7 +781,7 @@ function G.bind(R, over)
     })
     R.confirm_form = confirm_form
     popup(R.OV_CONFIRM, confirm_form, {width=396, handle=function(event)
-        if event.id == "confirm" then R.start_level(R.g.level); R.overlay = R.OV_NONE
+        if event.id == "confirm" then R.start_level(R.g.level)
         else R.overlay = R.OV_PAUSE end
     end})
 
@@ -768,9 +790,20 @@ function G.bind(R, over)
         match3.popup_header(failed.title),
         N.button {id="retry",text=failed.retry,height=50},
         N.button {id="town",text=failed.town,height=42,role="secondary"},
+        R.purchases and N.button {id="move_booster",height=42,role="secondary",visible_field="offer_booster"},
     })
-    popup(R.OV_FAILED, R.failed_form, {width=404, dismiss=false, handle=function(event)
-        if event.id == "retry" then R.start_level(R.g.level) else R.on_island, R.overlay = true, R.OV_NONE end
+    popup(R.OV_FAILED, R.failed_form, {width=404, dismiss=false, prepare=function()
+        if R.purchases then
+            local eligible = R.g.lost and R.g.moves <= 0 and R.purchases.can_play(R.g.level)
+            R.failed_form.values.offer_booster = eligible
+            if eligible then R.failed_form:set("move_booster", R.purchases.booster_label()) end
+        end
+    end, live=function(event) return event.id == "move_booster" end, handle=function(event)
+        if event.id == "move_booster" then
+            if R.g.lost and R.g.moves <= 0 and R.purchases.can_play(R.g.level)
+                and R.purchases.use_or_offer_booster() then R.continue_after_loss(5) end
+        elseif event.id == "retry" then R.start_level(R.g.level)
+        else R.on_island, R.overlay = true, R.OV_NONE end
     end})
 
     local region = W.zone
@@ -1407,9 +1440,16 @@ function G.bind(R, over)
         return rules.game_start(level, seed, R.board_context and R.board_context(preview))
     end
 
+    local function can_play_board(level)
+        if level > R.prog.level then return false end
+        if not R.purchases or R.purchases.can_play(level) then return true end
+        R.purchases.offer_level(level)
+        return false
+    end
+
     function R.start_level(chosen)
         local lvl = num.clampi(chosen or R.prog.level, 0, LEVELS - 1)
-        if lvl > R.prog.level then return false end
+        if not can_play_board(lvl) then return false end
         -- A lost attempt moves the deal on, as a win does: a retry gets a new
         -- board, not the same hard one again.
         if R.g and R.g.lost and R.g.level == lvl then
@@ -1433,6 +1473,7 @@ function G.bind(R, over)
 
     function R.play_level(level)
         if R.g and R.g.level == level and not R.g.won and not R.g.lost then
+            if not can_play_board(level) then return false end
             if R.refresh_board_bonuses then R.refresh_board_bonuses() end
             R.on_island = false; R.overlay = R.OV_NONE
             if R.phase == R.PH_IDLE or R.phase == R.PH_PRESENT then R.present_board() end
@@ -1855,7 +1896,9 @@ function G.app(R)
         end
         R.story_current, R.story_preview, R.story_before_result = nil, false, false
         R.layout()
-        R.start_level()
+        local initial = math.min(R.prog.level, LEVELS - 1)
+        if R.purchases and not R.purchases.can_play(initial) then initial = 0 end
+        R.start_level(initial)
         if R.prog.level >= LEVELS then
             R.g.won, R.on_island = true, true
         end

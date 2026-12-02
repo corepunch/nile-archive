@@ -58,7 +58,6 @@
     "kind-5": "festive-5",
     "scene-1": "background",
     "scene-2": "background",
-    "market-1": "festive-3",
     "score": "complete"
   },
   "frames": {
@@ -215,10 +214,19 @@
         128
       ]
     },
-    "market-10": {
+    "market-1": {
       "atlas": "pieces",
       "box": [
         128,
+        256,
+        128,
+        128
+      ]
+    },
+    "market-10": {
+      "atlas": "pieces",
+      "box": [
+        256,
         256,
         128,
         128
@@ -227,7 +235,7 @@
     "market-11": {
       "atlas": "pieces",
       "box": [
-        256,
+        384,
         256,
         128,
         128
@@ -236,7 +244,7 @@
     "market-12": {
       "atlas": "pieces",
       "box": [
-        384,
+        512,
         256,
         128,
         128
@@ -245,7 +253,7 @@
     "market-13": {
       "atlas": "pieces",
       "box": [
-        512,
+        640,
         256,
         128,
         128
@@ -254,7 +262,7 @@
     "market-14": {
       "atlas": "pieces",
       "box": [
-        640,
+        768,
         256,
         128,
         128
@@ -263,7 +271,7 @@
     "market-15": {
       "atlas": "pieces",
       "box": [
-        768,
+        896,
         256,
         128,
         128
@@ -272,8 +280,8 @@
     "market-16": {
       "atlas": "pieces",
       "box": [
-        896,
-        256,
+        0,
+        384,
         128,
         128
       ]
@@ -281,7 +289,7 @@
     "market-17": {
       "atlas": "pieces",
       "box": [
-        0,
+        128,
         384,
         128,
         128
@@ -290,7 +298,7 @@
     "market-18": {
       "atlas": "pieces",
       "box": [
-        128,
+        256,
         384,
         128,
         128
@@ -299,7 +307,7 @@
     "market-19": {
       "atlas": "pieces",
       "box": [
-        256,
+        384,
         384,
         128,
         128
@@ -308,7 +316,7 @@
     "market-2": {
       "atlas": "pieces",
       "box": [
-        384,
+        512,
         384,
         128,
         128
@@ -317,7 +325,7 @@
     "market-20": {
       "atlas": "pieces",
       "box": [
-        512,
+        640,
         384,
         128,
         128
@@ -326,7 +334,7 @@
     "market-21": {
       "atlas": "pieces",
       "box": [
-        640,
+        768,
         384,
         128,
         128
@@ -335,7 +343,7 @@
     "market-3": {
       "atlas": "pieces",
       "box": [
-        768,
+        896,
         384,
         128,
         128
@@ -344,8 +352,8 @@
     "market-4": {
       "atlas": "pieces",
       "box": [
-        896,
-        384,
+        0,
+        512,
         128,
         128
       ]
@@ -353,7 +361,7 @@
     "market-5": {
       "atlas": "pieces",
       "box": [
-        0,
+        128,
         512,
         128,
         128
@@ -362,7 +370,7 @@
     "market-6": {
       "atlas": "pieces",
       "box": [
-        128,
+        256,
         512,
         128,
         128
@@ -371,7 +379,7 @@
     "market-7": {
       "atlas": "pieces",
       "box": [
-        256,
+        384,
         512,
         128,
         128
@@ -380,7 +388,7 @@
     "market-8": {
       "atlas": "pieces",
       "box": [
-        384,
+        512,
         512,
         128,
         128
@@ -389,7 +397,7 @@
     "market-9": {
       "atlas": "pieces",
       "box": [
-        512,
+        640,
         512,
         128,
         128
@@ -398,7 +406,7 @@
     "resource-wallet-food": {
       "atlas": "pieces",
       "box": [
-        640,
+        768,
         512,
         128,
         128
@@ -407,7 +415,7 @@
     "resource-wallet-supplies": {
       "atlas": "pieces",
       "box": [
-        768,
+        896,
         512,
         128,
         128
@@ -416,8 +424,8 @@
     "story-cocoa": {
       "atlas": "pieces",
       "box": [
-        896,
-        512,
+        0,
+        640,
         128,
         128
       ]
@@ -425,7 +433,7 @@
     "story-lantern": {
       "atlas": "pieces",
       "box": [
-        0,
+        128,
         640,
         128,
         128
@@ -434,7 +442,7 @@
     "story-letter": {
       "atlas": "pieces",
       "box": [
-        128,
+        256,
         640,
         128,
         128
@@ -443,7 +451,7 @@
     "story-ribbon": {
       "atlas": "pieces",
       "box": [
-        256,
+        384,
         640,
         128,
         128
@@ -452,7 +460,7 @@
     "story-scarf": {
       "atlas": "pieces",
       "box": [
-        384,
+        512,
         640,
         128,
         128
@@ -461,7 +469,7 @@
     "story-telegram": {
       "atlas": "pieces",
       "box": [
-        512,
+        640,
         640,
         128,
         128
@@ -1796,7 +1804,7 @@
       "games/christmas-market/art/registered/expedition-hud/quest-check.png": "1c7b2cf9ec9e27bb9adeeb2014d7d17a53c34731e0d005fe7fa96e69ffb1dd8b",
       "games/christmas-market/art/registered/expedition-hud/shop-built.png": "fbfd9c29bebcc710ead0261f3fc179499b93419f7e08247cc69be617dd115106",
       "games/christmas-market/art/registered/expedition-hud/shop-locked.png": "22ce874cec43ce0380af2aa2b5553e2fe9f01b8dea4672efcab54ecf2083e6af",
-      "games/christmas-market/art/registered/market-goods.png": "550b3c7af563562d06b52f4fed7da8bf1513b3ef4fa36f3f35449ef2e57f1cba",
+      "games/christmas-market/art/registered/market-goods.png": "c6df8d4a231464689be217a4eb1f2973f95d58edfeb9d5c4c0b6717952fdd64d",
       "games/christmas-market/art/registered/square-cells/square-double.png": "1a2c38828aed85d93f6a799de9bb576b7d2c07990b09da580be80e638f273149",
       "games/christmas-market/art/registered/square-cells/square-frame-1.png": "2cfc113d1a21e3a311eef493f0d6175728f3f73737df03cfa5bfd313f40be9f0",
       "games/christmas-market/art/registered/square-cells/square-frame-10.png": "c162ea2ebed2360b64ad4f1ed63021e08b719b0ad4df9e44905c9e1c24ddcf63",
@@ -1831,7 +1839,7 @@
       "games/christmas-market/art/square-frame/styles.json": "029f01b1130d9cbc5588eebc1d00faacb371a2463fdc9e27a4919a57b8bff214",
       "games/christmas-market/art/square-frame/variants.png": "3df9d5d0d095006246bf3244c48cb652bc088f7170ecb8a598ae5ae0a797ee0b",
       "games/christmas-market/data/board/backs/background.jpg": "4f8fecfd1362236b8755e1ef49b40c3926ee1abc6eec918eae932618356c01d7",
-      "games/christmas-market/data/story/characters/noelle.png": "0bda5ca55b35609e4a9eda5f2386d38ce3459d7704bfd2f026120373a79a5521",
+      "games/christmas-market/data/story/characters/noelle.png": "3c72d4275fe2575df4271408d1c2b520a4f9b003b1ac7dd96f9bcfd34a83b454",
       "games/relic-rush/art/registered/resource-pieces/wallet-food.png": "0e9289814444b3b2223b3058c10c9e01f7dcaf3c68e57662779c391ebad5380c",
       "games/relic-rush/art/registered/resource-pieces/wallet-supplies.png": "56d752b61f5fa5870f0225e468ed3d2a901ce6d8a5183f1806781946b942f502",
       "tools/match3_buttons.py": "665d065c8547a24aeb56f13edd590fc2396fb12efd64b81f038d8953b621bce9",
@@ -1844,10 +1852,10 @@
       "games/christmas-market/data/board/cells.png": "fc971b7df590510a9d8c6129e842cf1ff4575828b15f1cf53e9b029477494f9e",
       "games/christmas-market/data/board/fx.png": "8f712272e75f6aff7529eb29b00ed7c394f95525ff75c623cc1f798176693e38",
       "games/christmas-market/data/board/hud.png": "d3e6666e7af6d7f0e2748d23fd440bf92f0c28a751b7c2707317c88b74ef1c7d",
-      "games/christmas-market/data/board/pieces.png": "e831810dcd61aebd531476ef815d6a21b468004994b709f1a96d08995a2f344f",
-      "games/christmas-market/lua/match3_atlases.lua": "342001512bd3f52df6be8e4b9d16ca33ae6a47a55edc6f2ee4e78b91ba4c2de8",
+      "games/christmas-market/data/board/pieces.png": "078a1a2c5147bd36bebad8a67544e909f933ee312ec9bc731ec5deae50d8c0ed",
+      "games/christmas-market/lua/match3_atlases.lua": "fe4e5fa757953a13e29b218bcc6fecd06c9460dbab81ec73235a7f59dde2e77b",
       "games/christmas-market/lua/match3_hud.lua": "a5d1fc373b20acff07a1f6ef704bf85e4dbffb4ba024b225d7f6f246f7cd9bd2",
-      "games/christmas-market/lua/match3_skin.lua": "d28dc9950e5201d4e3c08086863958f6dda2720260e85b4f2727704728e290e3"
+      "games/christmas-market/lua/match3_skin.lua": "24dd8541922938f96f39c23b37c2f9e67acc026b7c6590cd2c206e4e1fb14ad4"
     }
   }
 }

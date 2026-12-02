@@ -1,11 +1,12 @@
 -- The shared portrait match-3 game (engine/lua/match3/game.lua): each game's
 -- lua/game_config.lua reaches the engine, and its journey content keeps the
--- story's meaning as data. Runs in Relic Rush and Christmas Market.
+-- story's meaning as data. Runs in Relic Rush and Tinsel Fair.
 local game = require("match3.game")
 local journey = require("journey")
 
 local W = game.config()
-check(W.app.id == testing.game, "game_config.lua is read at load time and names its game")
+local save_namespace = testing.game == "christmas-market" and "tinsel-fair" or testing.game
+check(W.app.id == save_namespace, "game_config.lua supplies the save namespace")
 check(#W.packs >= 1 and W.catalogue.title ~= game.DEFAULTS.catalogue.title, "packs and the shop's title come from the game")
 check(W.notices.reward_building ~= game.DEFAULTS.notices.reward_building, "the game words replace the engine defaults")
 check(W.confirm.cancel == game.DEFAULTS.confirm.cancel, "words a game leaves out keep the engine default")

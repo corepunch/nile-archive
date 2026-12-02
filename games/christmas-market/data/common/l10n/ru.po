@@ -1093,16 +1093,16 @@ msgid "Baker"
 msgstr "Пекарь"
 
 #: games/christmas-market/lua/narrative.lua
-msgid "Bellmere glassblower"
-msgstr "Стеклодув из Беллмира"
-
-#: games/christmas-market/lua/narrative.lua
 msgid "Christmas market keeper"
 msgstr "Хозяйка рождественской ярмарки"
 
 #: games/christmas-market/lua/narrative.lua
 msgid "Fisherman, Lakeside smokehouse"
 msgstr "Рыбак, коптильня у озера"
+
+#: games/christmas-market/lua/narrative.lua
+msgid "Glassblower"
+msgstr "Стеклодув"
 
 #: games/christmas-market/lua/narrative.lua
 msgid "Henrik Strand"
@@ -1172,6 +1172,63 @@ msgstr "Игрушечник"
 #: games/christmas-market/lua/narrative.lua
 msgid "Tree seller"
 msgstr "Продавец ёлок"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Close"
+msgstr "Закрыть"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Full campaign unlocked"
+msgstr "Полная кампания открыта"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get 3 move boosters"
+msgstr "Купить 3 бустера ходов"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get all 80 remaining winter wishes through Christmas."
+msgstr "Откройте все 80 оставшихся уровней, включая Рождество."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get three boosters. Each adds five moves to a wish when you run out."
+msgstr "В наборе три бустера. Каждый добавляет пять ходов, когда они заканчиваются."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Move boosters"
+msgstr "Бустеры ходов"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "No campaign purchase to restore."
+msgstr "Нет покупок кампании для восстановления."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Purchases"
+msgstr "Покупки"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Restore purchases"
+msgstr "Восстановить покупки"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "The App Store is unavailable. Try again later."
+msgstr "App Store недоступен. Попробуй позже."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Unlock the full campaign"
+msgstr "Открыть всю кампанию"
+
+#: games/christmas-market/lua/purchases.lua
+#, lua-format
+msgid "Use +5 moves (%d left)"
+msgstr "Использовать +5 ходов (осталось %d)"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your full campaign has been restored."
+msgstr "Ваша полная кампания восстановлена."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your purchase is awaiting approval."
+msgstr "Покупка ожидает подтверждения."
 
 #. TRANSLATORS: %s is a currency: Tokens, Treats or Materials
 #: games/christmas-market/lua/screens.lua

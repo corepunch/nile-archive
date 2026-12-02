@@ -6,22 +6,22 @@
     "market-0": {
       "name": "snow-dusted fir",
       "source_crop": [
-        14,
-        11,
-        252,
-        250
+        929,
+        39,
+        1284,
+        411
       ],
       "fitted_size": [
-        96,
-        96
+        95,
+        100
       ],
       "offset": [
-        16,
-        15
+        17,
+        14
       ],
       "alpha_center": [
-        64.8336,
-        71.9057
+        64.4821,
+        70.1196
       ],
       "registered_box": [
         0,
@@ -29,7 +29,36 @@
         128,
         128
       ],
-      "anchor": "silhouette"
+      "anchor": "silhouette",
+      "source": "art/market-goods/lantern-lane-goods.png"
+    },
+    "market-1": {
+      "name": "knitted mitten",
+      "source_crop": [
+        476,
+        469,
+        833,
+        858
+      ],
+      "fitted_size": [
+        99,
+        108
+      ],
+      "offset": [
+        19,
+        8
+      ],
+      "alpha_center": [
+        64.4483,
+        63.8051
+      ],
+      "registered_box": [
+        128,
+        0,
+        128,
+        128
+      ],
+      "source": "art/market-goods/lantern-lane-goods.png"
     },
     "market-2": {
       "name": "silver snowflake coin",
@@ -61,22 +90,22 @@
     "market-3": {
       "name": "sun coin",
       "source_crop": [
-        9,
-        7,
-        120,
-        122
+        917,
+        480,
+        1287,
+        851
       ],
       "fitted_size": [
-        111,
-        115
+        112,
+        112
       ],
       "offset": [
-        9,
-        7
+        8,
+        8
       ],
       "alpha_center": [
-        64.2375,
-        64.366
+        64.2057,
+        64.1116
       ],
       "registered_box": [
         384,
@@ -84,7 +113,7 @@
         128,
         128
       ],
-      "source": "../relic-rush/art/registered/campaign-pieces.png"
+      "source": "art/market-goods/lantern-lane-goods.png"
     },
     "market-4": {
       "name": "bundled pine",
@@ -252,56 +281,58 @@
     "market-10": {
       "name": "candle lantern",
       "source_crop": [
-        544,
-        516,
-        726,
-        768
+        76,
+        465,
+        371,
+        858
       ],
       "fitted_size": [
-        72,
-        100
+        74,
+        98
       ],
       "offset": [
-        28,
-        7
+        27,
+        9
       ],
       "alpha_center": [
-        63.9234,
-        64.454
+        63.7298,
+        64.4703
       ],
       "registered_box": [
         256,
         256,
         128,
         128
-      ]
+      ],
+      "source": "art/market-goods/lantern-lane-goods.png"
     },
     "market-11": {
       "name": "hot cocoa",
       "source_crop": [
-        775,
-        527,
-        1014,
-        761
+        1357,
+        502,
+        1759,
+        835
       ],
       "fitted_size": [
-        104,
-        102
+        102,
+        84
       ],
       "offset": [
-        17,
-        8
+        18,
+        23
       ],
       "alpha_center": [
-        64.3834,
-        63.6153
+        63.8842,
+        64.447
       ],
       "registered_box": [
         384,
         256,
         128,
         128
-      ]
+      ],
+      "source": "art/market-goods/lantern-lane-goods.png"
     },
     "market-12": {
       "name": "dressed stone",
@@ -362,10 +393,10 @@
     "market-14": {
       "name": "glass bauble",
       "source_crop": [
-        538,
-        771,
-        735,
-        1024
+        69,
+        26,
+        373,
+        419
       ],
       "fitted_size": [
         76,
@@ -373,18 +404,19 @@
       ],
       "offset": [
         26,
-        7
+        8
       ],
       "alpha_center": [
-        64.1744,
-        64.1366
+        64.1515,
+        63.7682
       ],
       "registered_box": [
         256,
         384,
         128,
         128
-      ]
+      ],
+      "source": "art/market-goods/lantern-lane-goods.png"
     },
     "market-15": {
       "name": "candy cane",
