@@ -43,6 +43,7 @@ end
 local serialize_completed = match3_game.bind_completed_rewards(R, rules)
 function R.serialize_campaign(s)
     local reading = save.is_reading(s)
+    R.prog.share_boost_level = s:int("share_boost_level", R.prog.share_boost_level or -1)
     local seen = R.prog.backdrops_seen or {}
     for _, unlock in ipairs(economy.unlocks) do
         local key = unlock.backdrop

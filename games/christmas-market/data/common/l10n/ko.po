@@ -1182,6 +1182,10 @@ msgid "Close"
 msgstr "닫기"
 
 #: games/christmas-market/lua/purchases.lua
+msgid "Come play Christmas at Bellmere with me!"
+msgstr "나와 함께 Christmas at Bellmere를 플레이해요!"
+
+#: games/christmas-market/lua/purchases.lua
 msgid "Get 3 move boosters"
 msgstr "이동 부스터 3개 받기"
 
@@ -1192,6 +1196,10 @@ msgstr "부스터 3개를 받으세요. 이동을 모두 쓰면 부스터 하나
 #: games/christmas-market/lua/purchases.lua
 msgid "Move boosters"
 msgstr "이동 부스터"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Share invite for +5 moves"
+msgstr "초대 공유로 이동 +5"
 
 #: games/christmas-market/lua/purchases.lua
 msgid "The App Store is unavailable. Try again later."

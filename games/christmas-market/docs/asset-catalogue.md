@@ -877,3 +877,18 @@ The red Moves medallion uses the existing `fx-tablet-glow` and
 `fx-tablet-spark` frames in an amber clockwise trail when 1–5 moves remain
 (`R.vfx_rim_trail`). Reduce Motion keeps the red face steady. Review the
 warning with `build/test/all --suite=christmas-market "shot low-moves"`.
+
+## Booster pack and share invitation
+
+- [Three Move Boosters](../art/store/three-move-boosters.jpg) shows three
+  brass and enamel pocket watches on a red velvet tray. The art indicates
+  the consumable pack. It is also displayed when the player owns boosters.
+  The runtime image is a centered horizontal crop with no interaction
+  states. Buttons use the existing Bellmere skin.
+- [Invitation banner](../data/common/share/bellmere-invitation.jpg) shows
+  Bellmere’s illuminated market arch and the original game name. iOS
+  receives the banner, localized share text and App Store link as separate
+  items. The image has no interaction states.
+
+Both illustrations were generated with built-in ImageGen. [Prompts and
+export settings](../art/store/prompts.md). [In-game offer](screenshots/booster-offer.jpg). Capture it with `build/test/christmas-market "shot booster-offer"`.

@@ -1182,6 +1182,10 @@ msgid "Close"
 msgstr "Chiudi"
 
 #: games/christmas-market/lua/purchases.lua
+msgid "Come play Christmas at Bellmere with me!"
+msgstr "Vieni a giocare a Christmas at Bellmere con me!"
+
+#: games/christmas-market/lua/purchases.lua
 msgid "Get 3 move boosters"
 msgstr "Ottieni 3 bonus mosse"
 
@@ -1192,6 +1196,10 @@ msgstr "Ottieni tre bonus. Ognuno aggiunge cinque mosse quando le esaurisci."
 #: games/christmas-market/lua/purchases.lua
 msgid "Move boosters"
 msgstr "Bonus mosse"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Share invite for +5 moves"
+msgstr "Condividi un invito: +5 mosse"
 
 #: games/christmas-market/lua/purchases.lua
 msgid "The App Store is unavailable. Try again later."

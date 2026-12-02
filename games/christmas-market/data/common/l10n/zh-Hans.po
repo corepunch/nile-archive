@@ -1182,6 +1182,10 @@ msgid "Close"
 msgstr "关闭"
 
 #: games/christmas-market/lua/purchases.lua
+msgid "Come play Christmas at Bellmere with me!"
+msgstr "来和我一起玩《Christmas at Bellmere》吧！"
+
+#: games/christmas-market/lua/purchases.lua
 msgid "Get 3 move boosters"
 msgstr "获取 3 个步数道具"
 
@@ -1192,6 +1196,10 @@ msgstr "获得三个道具。步数用完时，每个道具可以增加五步。
 #: games/christmas-market/lua/purchases.lua
 msgid "Move boosters"
 msgstr "步数道具"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Share invite for +5 moves"
+msgstr "发给好友，获得 5 步"
 
 #: games/christmas-market/lua/purchases.lua
 msgid "The App Store is unavailable. Try again later."

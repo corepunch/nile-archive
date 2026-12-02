@@ -255,3 +255,8 @@ on the same board. Verified purchases and unused stock persist on the device.
 In the iOS sandbox, run out of moves and purchase a three-pack. Apply one
 booster, check the same board gains five moves, then relaunch to verify the
 remaining stock.
+
+On the current campaign wish, the player can also get five moves once
+by completing a share from the iOS share sheet. Bellmere supplies the
+invitation artwork and App Store link. The share destination controls
+which items are published.

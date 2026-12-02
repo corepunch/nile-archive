@@ -1182,6 +1182,10 @@ msgid "Close"
 msgstr "閉じる"
 
 #: games/christmas-market/lua/purchases.lua
+msgid "Come play Christmas at Bellmere with me!"
+msgstr "一緒に『Christmas at Bellmere』で遊ぼう！"
+
+#: games/christmas-market/lua/purchases.lua
 msgid "Get 3 move boosters"
 msgstr "手数ブースターを3個入手"
 
@@ -1192,6 +1196,10 @@ msgstr "ブースターを3個入手できます。手数がなくなったと�
 #: games/christmas-market/lua/purchases.lua
 msgid "Move boosters"
 msgstr "手数ブースター"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Share invite for +5 moves"
+msgstr "シェアして＋5手"
 
 #: games/christmas-market/lua/purchases.lua
 msgid "The App Store is unavailable. Try again later."

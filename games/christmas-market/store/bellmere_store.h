@@ -6,6 +6,22 @@ void bellmere_store_start(void);
 int32_t bellmere_store_balance(void);
 bool bellmere_store_spend(void);
 void bellmere_store_offer(const char *const *labels);
+int32_t bellmere_share_status(void);
+bool bellmere_share_invite(const char *message, const char *artwork);
+
+static int lbellmere_share_status(lua_State *state)
+{
+    lua_pushinteger(state, bellmere_share_status());
+    return 1;
+}
+
+static int lbellmere_share_invite(lua_State *state)
+{
+    const char *message = luaL_checkstring(state, 1);
+    const char *artwork = luaL_checkstring(state, 2);
+    lua_pushboolean(state, bellmere_share_invite(message, artwork));
+    return 1;
+}
 
 static int lbellmere_store_balance(lua_State *state)
 {
@@ -35,7 +51,8 @@ static void bellmere_store_open(lua_State *state)
 {
     static const luaL_Reg methods[] = {
         {"balance", lbellmere_store_balance},
-        {"spend", lbellmere_store_spend}, {"offer", lbellmere_store_offer}, {NULL, NULL},
+        {"spend", lbellmere_store_spend}, {"offer", lbellmere_store_offer},
+        {"share", lbellmere_share_invite}, {"share_status", lbellmere_share_status}, {NULL, NULL},
     };
     luaL_newlib(state, methods);
     script_modules_register(state, "bellmere.store");

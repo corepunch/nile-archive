@@ -765,20 +765,42 @@ function G.bind(R, over)
     end})
 
     local failed = W.failed
+    local purchases = R.purchases
+    local shared_board
     R.failed_form = ui.form(N.column {panel=true,
         match3.popup_header(failed.title),
+        purchases and purchases.booster_art and N.image {id="booster_art",height=122,visible_field="offer_booster"},
         N.button {id="retry",text=failed.retry,height=50},
         N.button {id="town",text=failed.town,height=42,role="secondary"},
-        R.purchases and N.button {id="move_booster",height=42,role="secondary",visible_field="offer_booster"},
+        purchases and N.button {id="move_booster",height=42,role="secondary",visible_field="offer_booster"},
+        purchases and purchases.share_label and N.button {id="share_invite",text=purchases.share_label,
+            height=42,role="secondary",visible_field="offer_share"},
     })
     popup(R.OV_FAILED, R.failed_form, {width=404, dismiss=false, prepare=function()
-        if R.purchases then
-            local eligible = R.g.lost and R.g.moves <= 0 and R.purchases.can_play(R.g.level)
-            R.failed_form.values.offer_booster = eligible
-            if eligible then R.failed_form:set("move_booster", R.purchases.booster_label()) end
+        if shared_board then
+            local result = purchases.share_status()
+            if result ~= 0 then
+                local board = shared_board
+                shared_board = nil
+                if result == 1 and board == R.g and purchases.share_claim() then
+                    R.continue_after_loss(5)
+                    return false
+                end
+            end
         end
-    end, live=function(event) return event.id == "move_booster" end, handle=function(event)
-        if event.id == "move_booster" then
+        if purchases then
+            local eligible = R.g.lost and R.g.moves <= 0 and purchases.can_play(R.g.level)
+            R.failed_form.values.offer_booster = eligible
+            if eligible then
+                R.failed_form:set("move_booster", purchases.booster_label())
+                if purchases.booster_art then R.failed_form:set("booster_art", purchases.booster_art()) end
+            end
+            R.failed_form.values.offer_share = not shared_board and purchases.share_available and purchases.share_available()
+        end
+    end, live=function(event) return event.id == "move_booster" or event.id == "share_invite" end, handle=function(event)
+        if event.id == "share_invite" then
+            if not shared_board and purchases.share_begin() then shared_board = R.g end
+        elseif event.id == "move_booster" then
             if R.g.lost and R.g.moves <= 0 and R.purchases.can_play(R.g.level)
                 and R.purchases.use_or_offer_booster() then R.continue_after_loss(5) end
         elseif event.id == "retry" then R.start_level(R.g.level)
