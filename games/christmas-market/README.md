@@ -246,7 +246,9 @@ Honey maple, teal panes and brass trim with snowy fir sprigs frame the winter wi
 ## iOS purchases
 
 First Advent includes the first 20 wishes for free. Each later chapter is a
-one-time purchase. A separate three-pack adds five moves per booster when a
+one-time purchase. A fresh installation starts with one complimentary +5-move
+booster. Spending it writes the balance to disk, including a zero balance.
+A separate three-pack adds five moves per booster when a
 board runs out of moves. The board can still be retried for free.
 
 Create these products in App Store Connect and attach them to the new
@@ -268,7 +270,8 @@ the app price. Coordinate the pricing change with the release of version 1.1.0.
 
 In the iOS sandbox, reach wish 21 and check the Second Advent offer. After
 buying it, check that the next chapter still requires its own purchase.
-Restore the chapters in Settings after reinstalling. Buy a booster pack at a
+Restore the chapters in Settings after reinstalling. On a fresh installation,
+use the sample, then relaunch and confirm that the sample stays spent. Buy a booster pack at a
 failed board, use one, and relaunch the game to verify the two remaining
 boosters are still available. A consumed booster applies to the current
 attempt. Consumables are stored locally and do not restore after deleting the

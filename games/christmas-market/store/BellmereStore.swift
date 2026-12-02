@@ -37,7 +37,8 @@ private final class BellmereStore {
         do {
             return try JSONDecoder().decode(Stock.self, from: Data(contentsOf: url))
         } catch let error as CocoaError where error.code == .fileReadNoSuchFile {
-            return Stock()
+            // One sample per installation. A saved zero balance stays zero.
+            return Stock(balance: 1)
         }
     }
 
