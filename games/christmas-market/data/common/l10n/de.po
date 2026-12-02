@@ -1194,32 +1194,13 @@ msgid "Move boosters"
 msgstr "Zugboni"
 
 #: games/christmas-market/lua/purchases.lua
-msgid "No chapter purchases to restore."
-msgstr "Keine Kapitelkäufe zum Wiederherstellen."
-
-#: games/christmas-market/lua/purchases.lua
-msgid "Restore purchases"
-msgstr "Käufe wiederherstellen"
-
-#: games/christmas-market/lua/purchases.lua
 msgid "The App Store is unavailable. Try again later."
 msgstr "Der App Store ist nicht verfügbar. Versuch es später erneut."
-
-#: games/christmas-market/lua/purchases.lua
-msgid "Unlock the full campaign"
-msgstr "Kampagne freischalten"
-
-msgid "Get all 80 remaining winter wishes through Christmas."
-msgstr "Spiele alle 80 verbleibenden Winterwünsche bis Weihnachten."
 
 #: games/christmas-market/lua/purchases.lua
 #, lua-format
 msgid "Use +5 moves (%d left)"
 msgstr "+5 Züge nutzen (noch %d)"
-
-#: games/christmas-market/lua/purchases.lua
-msgid "Your chapters have been restored."
-msgstr "Deine Kapitel wurden wiederhergestellt."
 
 #: games/christmas-market/lua/purchases.lua
 msgid "Your purchase is awaiting approval."

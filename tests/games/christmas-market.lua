@@ -20,6 +20,8 @@ rules("christmas_story")
 rules("upgrades")
 rules("christmas_leaderboard")
 rules("rating")
+rules("bellmere_purchases", "tests/fixtures/bellmere-purchases")
+shot("booster-offer", "480x900", "--lua tests/fixtures/bellmere-purchases;games/christmas-market/lua;. --frames 45")
 smoke(nil, nil, "quick")   -- CI's one quick gameplay smoke
 smoke("--lua tests/fixtures/portrait-menu;games/christmas-market/lua;.", "portrait-menu")
 smoke("--lua tests/fixtures/portrait-menu;games/christmas-market/lua;. --returning --size 390x844 --safe-area 0,47,0,34", "portrait-menu-returning")

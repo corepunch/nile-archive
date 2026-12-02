@@ -12,7 +12,7 @@ local economy = require("economy")
 local match3_game = require("match3.game")
 local art = require("art")
 local purchases = require("purchases")
-if purchases.bind then purchases.bind(R, rules, require("game_config").epochs) end
+if purchases.bind then purchases.bind(R) end
 require("screens")
 require("narrative")
 require("chimney_smoke")

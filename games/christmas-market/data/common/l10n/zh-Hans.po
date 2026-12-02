@@ -1194,32 +1194,13 @@ msgid "Move boosters"
 msgstr "步数道具"
 
 #: games/christmas-market/lua/purchases.lua
-msgid "No chapter purchases to restore."
-msgstr "没有可恢复的章节购买记录。"
-
-#: games/christmas-market/lua/purchases.lua
-msgid "Restore purchases"
-msgstr "恢复购买"
-
-#: games/christmas-market/lua/purchases.lua
 msgid "The App Store is unavailable. Try again later."
 msgstr "App Store 暂不可用。请过一会再试。"
-
-#: games/christmas-market/lua/purchases.lua
-msgid "Unlock the full campaign"
-msgstr "解锁全部关卡"
-
-msgid "Get all 80 remaining winter wishes through Christmas."
-msgstr "解锁剩余 80 个冬日心愿，一直玩到圣诞节。"
 
 #: games/christmas-market/lua/purchases.lua
 #, lua-format
 msgid "Use +5 moves (%d left)"
 msgstr "使用 +5 步（剩余 %d 个）"
-
-#: games/christmas-market/lua/purchases.lua
-msgid "Your chapters have been restored."
-msgstr "已恢复购买的章节。"
 
 #: games/christmas-market/lua/purchases.lua
 msgid "Your purchase is awaiting approval."

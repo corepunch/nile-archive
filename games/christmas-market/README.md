@@ -245,33 +245,13 @@ Honey maple, teal panes and brass trim with snowy fir sprigs frame the winter wi
 
 ## iOS purchases
 
-First Advent includes the first 20 wishes for free. One permanent purchase
-unlocks all 80 remaining wishes across Second Advent, Third Advent, Fourth
-Advent, and Christmas. A fresh installation starts with one complimentary
-+5-move booster. A separate three-pack adds five moves per booster when a
-board runs out of moves. Retrying is free.
+All 100 wishes are free to play with the usual campaign progression. The game
+keeps its existing iOS listing and bundle ID, `com.corepunch.christmasmarket`.
+The only purchase is the consumable Three Move Boosters pack at $0.99 in the
+US (`com.corepunch.christmasmarket.moves_pack`). When a board runs out of
+moves, retrying is free. A player can also use one booster for five more moves
+on the same board. Verified purchases and unused stock persist on the device.
 
-Create these products in App Store Connect and attach them to the new
-release. The proposed German price is €0.99 for each product.
-
-| Product | Type | Product ID |
-| --- | --- | --- |
-| Full Campaign | Non-consumable | `com.corepunch.christmasmarket.free.campaign` |
-| Three Move Boosters | Consumable | `com.corepunch.christmasmarket.free.moves-pack` |
-
-Create a new free iOS app record for `com.corepunch.christmasmarket.free`
-and attach the products to version 1.0.0. Enable Game Center for the new app
-and configure the leaderboard above. The existing paid app has its own
-installation, saves and storefront. Purchases for the free app are tied to
-its own record. Once Apple assigns the new numeric ID, set `app.app_store_id`
-in `lua/game_config.lua` to enable the Settings link to its review form.
-
-In the iOS sandbox, reach wish 21 and check the full campaign offer. After
-buying it, verify all four remaining chapters are covered by the same entitlement
-and their normal progression requirements still apply.
-Restore the full campaign in Settings after reinstalling. On a fresh installation,
-use the sample, then relaunch and confirm that it stays spent. Buy a booster
-pack at a failed board, use one, and relaunch to verify the two remaining
-boosters are still available. A consumed booster applies to the current
-attempt. Consumables are stored locally and do not restore after deleting the
-app.
+In the iOS sandbox, run out of moves and purchase a three-pack. Apply one
+booster, check the same board gains five moves, then relaunch to verify the
+remaining stock.

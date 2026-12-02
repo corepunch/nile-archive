@@ -1194,32 +1194,13 @@ msgid "Move boosters"
 msgstr "Potenciadores de movimientos"
 
 #: games/christmas-market/lua/purchases.lua
-msgid "No chapter purchases to restore."
-msgstr "No hay compras de capítulos que restaurar."
-
-#: games/christmas-market/lua/purchases.lua
-msgid "Restore purchases"
-msgstr "Restaurar compras"
-
-#: games/christmas-market/lua/purchases.lua
 msgid "The App Store is unavailable. Try again later."
 msgstr "La App Store no está disponible. Inténtalo más tarde."
-
-#: games/christmas-market/lua/purchases.lua
-msgid "Unlock the full campaign"
-msgstr "Desbloquea la campaña completa"
-
-msgid "Get all 80 remaining winter wishes through Christmas."
-msgstr "Accede a los 80 deseos de invierno restantes hasta Navidad."
 
 #: games/christmas-market/lua/purchases.lua
 #, lua-format
 msgid "Use +5 moves (%d left)"
 msgstr "Usar +5 movimientos (quedan %d)"
-
-#: games/christmas-market/lua/purchases.lua
-msgid "Your chapters have been restored."
-msgstr "Se han restaurado tus capítulos."
 
 #: games/christmas-market/lua/purchases.lua
 msgid "Your purchase is awaiting approval."
