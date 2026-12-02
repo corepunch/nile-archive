@@ -245,21 +245,18 @@ Honey maple, teal panes and brass trim with snowy fir sprigs frame the winter wi
 
 ## iOS purchases
 
-First Advent includes the first 20 wishes for free. Each later chapter is a
-one-time purchase. A fresh installation starts with one complimentary +5-move
-booster. Spending it writes the balance to disk, including a zero balance.
-A separate three-pack adds five moves per booster when a
-board runs out of moves. The board can still be retried for free.
+First Advent includes the first 20 wishes for free. One permanent purchase
+unlocks all 80 remaining wishes across Second Advent, Third Advent, Fourth
+Advent, and Christmas. A fresh installation starts with one complimentary
++5-move booster. A separate three-pack adds five moves per booster when a
+board runs out of moves. Retrying is free.
 
 Create these products in App Store Connect and attach them to the new
 release. The proposed German price is €0.99 for each product.
 
 | Product | Type | Product ID |
 | --- | --- | --- |
-| Second Advent | Non-consumable | `com.corepunch.christmasmarket.free.advent2` |
-| Third Advent | Non-consumable | `com.corepunch.christmasmarket.free.advent3` |
-| Fourth Advent | Non-consumable | `com.corepunch.christmasmarket.free.advent4` |
-| Christmas | Non-consumable | `com.corepunch.christmasmarket.free.christmas` |
+| Full Campaign | Non-consumable | `com.corepunch.christmasmarket.free.campaign` |
 | Three Move Boosters | Consumable | `com.corepunch.christmasmarket.free.moves-pack` |
 
 Create a new free iOS app record for `com.corepunch.christmasmarket.free`
@@ -269,11 +266,12 @@ installation, saves and storefront. Purchases for the free app are tied to
 its own record. Once Apple assigns the new numeric ID, set `app.app_store_id`
 in `lua/game_config.lua` to enable the Settings link to its review form.
 
-In the iOS sandbox, reach wish 21 and check the Second Advent offer. After
-buying it, check that the next chapter still requires its own purchase.
-Restore the chapters in Settings after reinstalling. On a fresh installation,
-use the sample, then relaunch and confirm that the sample stays spent. Buy a booster pack at a
-failed board, use one, and relaunch the game to verify the two remaining
+In the iOS sandbox, reach wish 21 and check the full campaign offer. After
+buying it, verify all four remaining chapters are covered by the same entitlement
+and their normal progression requirements still apply.
+Restore the full campaign in Settings after reinstalling. On a fresh installation,
+use the sample, then relaunch and confirm that it stays spent. Buy a booster
+pack at a failed board, use one, and relaunch to verify the two remaining
 boosters are still available. A consumed booster applies to the current
 attempt. Consumables are stored locally and do not restore after deleting the
 app.
