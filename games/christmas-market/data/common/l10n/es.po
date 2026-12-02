@@ -868,6 +868,10 @@ msgstr "Cruz de deseos"
 msgid "Wrapped gift"
 msgstr "Regalo envuelto"
 
+#: games/christmas-market/lua/game_config.lua
+msgid "A Christmas Market"
+msgstr "Un mercado navideño"
+
 #. TRANSLATORS: %d is the number of wishes in the campaign (100)
 #: games/christmas-market/lua/game_config.lua
 #, lua-format

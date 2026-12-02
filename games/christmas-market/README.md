@@ -7,7 +7,8 @@ only. Set `DEVICE="name or UDID"` to choose one. See the
 
 An in-progress Christmas market game based on Relic Rush's square match-3 and free-placement city systems. The market has 41 buildings and decorations. Smoke rises from nine working chimneys in town. See the [building catalogue](docs/building-catalogue.md).
 
-The illustrated title screen offers Play and Settings from the first launch.
+The illustrated title screen introduces Tinsel Fair with the subtitle
+“A Christmas Market” and offers Play and Settings from the first launch.
 The early wishes teach swaps, Line Gems, Rainbow Gems and tinsel on the board.
 New tools explain how to charge and use them. Collect the first reward to visit
 the market. On the first board, Noelle explains how matches fund the market, and Agnes welcomes you in from the cold. Each new stall

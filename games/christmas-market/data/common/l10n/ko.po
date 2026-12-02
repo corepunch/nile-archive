@@ -868,6 +868,10 @@ msgstr "소원 십자가"
 msgid "Wrapped gift"
 msgstr "포장한 선물"
 
+#: games/christmas-market/lua/game_config.lua
+msgid "A Christmas Market"
+msgstr "크리스마스 마켓"
+
 #. TRANSLATORS: %d is the number of wishes in the campaign (100)
 #: games/christmas-market/lua/game_config.lua
 #, lua-format

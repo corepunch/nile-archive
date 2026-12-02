@@ -10,7 +10,8 @@ return {
     app = {title = title, id = "tinsel-fair", clear = "#15152D",
         privacy_url = "https://github.com/corepunch/nile-archive/blob/feature/tinsel-fair-privacy/docs/TINSEL_FAIR_PRIVACY.md"},
     song = "song",   -- lua/song.lua, the looping soundtrack
-    menu = {title = {l10n.upper(title)}, title_em = 58, play = tr("PLAY"),
+    menu = {title = {l10n.upper(title)}, title_em = 58,
+        subtitle = l10n.upper(tr("A Christmas Market")), subtitle_em = 29, play = tr("PLAY"),
         town = tr("VISIT MARKET"), continue_in_town = true},
     campaign_dialogue = true,
     epochs = {tr("First Advent"), tr("Second Advent"), tr("Third Advent"), tr("Fourth Advent"), tr("Christmas")},
