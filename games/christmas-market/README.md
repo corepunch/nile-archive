@@ -242,3 +242,34 @@ charge carry between wishes.
 ### Board
 
 Honey maple, teal panes and brass trim with snowy fir sprigs frame the winter wishes.
+
+## iOS purchases
+
+First Advent includes the first 20 wishes for free. Each later chapter is a
+one-time purchase. A separate three-pack adds five moves per booster when a
+board runs out of moves. The board can still be retried for free.
+
+Create these products in App Store Connect and attach them to the new
+release. The proposed German price is €0.99 for each product.
+
+| Product | Type | Product ID |
+| --- | --- | --- |
+| Second Advent | Non-consumable | `com.corepunch.christmasmarket.advent2` |
+| Third Advent | Non-consumable | `com.corepunch.christmasmarket.advent3` |
+| Fourth Advent | Non-consumable | `com.corepunch.christmasmarket.advent4` |
+| Christmas | Non-consumable | `com.corepunch.christmasmarket.christmas` |
+| Three Move Boosters | Consumable | `com.corepunch.christmasmarket.moves-pack` |
+
+Existing customers keep all chapters. The signed App Store transaction's
+original iOS build number distinguishes a paid download from a free one.
+Confirm the first free archive reports build 10000 or later, and that every
+previously released paid archive reports a build below 10000, before changing
+the app price. Coordinate the pricing change with the release of version 1.1.0.
+
+In the iOS sandbox, reach wish 21 and check the Second Advent offer. After
+buying it, check that the next chapter still requires its own purchase.
+Restore the chapters in Settings after reinstalling. Buy a booster pack at a
+failed board, use one, and relaunch the game to verify the two remaining
+boosters are still available. A consumed booster applies to the current
+attempt. Consumables are stored locally and do not restore after deleting the
+app.

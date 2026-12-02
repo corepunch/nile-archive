@@ -1177,6 +1177,51 @@ msgstr "Brinquedista"
 msgid "Tree seller"
 msgstr "Vendedor de árvores"
 
+#: games/christmas-market/lua/purchases.lua
+msgid "Close"
+msgstr "Fechar"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get 3 move boosters"
+msgstr "Obter 3 bônus de jogadas"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get three boosters. Each adds five moves to a wish when you run out."
+msgstr "Obtenha três bônus. Cada um adiciona cinco jogadas quando as suas acabarem."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Move boosters"
+msgstr "Bônus de jogadas"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "No chapter purchases to restore."
+msgstr "Não há compras de capítulos para restaurar."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Restore purchases"
+msgstr "Restaurar compras"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "The App Store is unavailable. Try again later."
+msgstr "A App Store está indisponível. Tente novamente mais tarde."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Unlock this chapter and its 20 winter wishes."
+msgstr "Desbloqueie este capítulo e seus 20 desejos de inverno."
+
+#: games/christmas-market/lua/purchases.lua
+#, lua-format
+msgid "Use +5 moves (%d left)"
+msgstr "Usar +5 jogadas (%d restantes)"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your chapters have been restored."
+msgstr "Seus capítulos foram restaurados."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your purchase is awaiting approval."
+msgstr "Sua compra está aguardando aprovação."
+
 #. TRANSLATORS: %s is a currency: Tokens, Treats or Materials
 #: games/christmas-market/lua/screens.lua
 #, lua-format

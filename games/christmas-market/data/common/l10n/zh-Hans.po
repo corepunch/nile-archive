@@ -1177,6 +1177,51 @@ msgstr "玩具匠"
 msgid "Tree seller"
 msgstr "卖树人"
 
+#: games/christmas-market/lua/purchases.lua
+msgid "Close"
+msgstr "关闭"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get 3 move boosters"
+msgstr "获取 3 个步数道具"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get three boosters. Each adds five moves to a wish when you run out."
+msgstr "获得三个道具。步数用完时，每个道具可以增加五步。"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Move boosters"
+msgstr "步数道具"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "No chapter purchases to restore."
+msgstr "没有可恢复的章节购买记录。"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Restore purchases"
+msgstr "恢复购买"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "The App Store is unavailable. Try again later."
+msgstr "App Store 暂不可用。请过一会再试。"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Unlock this chapter and its 20 winter wishes."
+msgstr "解锁本章节及其中的 20 个冬日愿望。"
+
+#: games/christmas-market/lua/purchases.lua
+#, lua-format
+msgid "Use +5 moves (%d left)"
+msgstr "使用 +5 步（剩余 %d 个）"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your chapters have been restored."
+msgstr "已恢复购买的章节。"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your purchase is awaiting approval."
+msgstr "你的购买正在等待批准。"
+
 #. TRANSLATORS: %s is a currency: Tokens, Treats or Materials
 #: games/christmas-market/lua/screens.lua
 #, lua-format

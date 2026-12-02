@@ -1177,6 +1177,51 @@ msgstr "Spielzeugmacher"
 msgid "Tree seller"
 msgstr "Baumverkäufer"
 
+#: games/christmas-market/lua/purchases.lua
+msgid "Close"
+msgstr "Schließen"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get 3 move boosters"
+msgstr "3 Zugboni holen"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get three boosters. Each adds five moves to a wish when you run out."
+msgstr "Hol dir drei Zugboni. Jeder gibt dir fünf weitere Züge, wenn du keine mehr hast."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Move boosters"
+msgstr "Zugboni"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "No chapter purchases to restore."
+msgstr "Keine Kapitelkäufe zum Wiederherstellen."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Restore purchases"
+msgstr "Käufe wiederherstellen"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "The App Store is unavailable. Try again later."
+msgstr "Der App Store ist nicht verfügbar. Versuch es später erneut."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Unlock this chapter and its 20 winter wishes."
+msgstr "Schalte dieses Kapitel und seine 20 Winterwünsche frei."
+
+#: games/christmas-market/lua/purchases.lua
+#, lua-format
+msgid "Use +5 moves (%d left)"
+msgstr "+5 Züge nutzen (noch %d)"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your chapters have been restored."
+msgstr "Deine Kapitel wurden wiederhergestellt."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your purchase is awaiting approval."
+msgstr "Dein Kauf wartet auf Genehmigung."
+
 #. TRANSLATORS: %s is a currency: Tokens, Treats or Materials
 #: games/christmas-market/lua/screens.lua
 #, lua-format

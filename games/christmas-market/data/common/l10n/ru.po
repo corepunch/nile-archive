@@ -1177,6 +1177,51 @@ msgstr "Игрушечник"
 msgid "Tree seller"
 msgstr "Продавец ёлок"
 
+#: games/christmas-market/lua/purchases.lua
+msgid "Close"
+msgstr "Закрыть"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get 3 move boosters"
+msgstr "Купить 3 бустера ходов"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Get three boosters. Each adds five moves to a wish when you run out."
+msgstr "В наборе три бустера. Каждый добавляет пять ходов, когда они заканчиваются."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Move boosters"
+msgstr "Бустеры ходов"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "No chapter purchases to restore."
+msgstr "Нет покупок глав для восстановления."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Restore purchases"
+msgstr "Восстановить покупки"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "The App Store is unavailable. Try again later."
+msgstr "App Store недоступен. Попробуй позже."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Unlock this chapter and its 20 winter wishes."
+msgstr "Открой эту главу и её 20 зимних желаний."
+
+#: games/christmas-market/lua/purchases.lua
+#, lua-format
+msgid "Use +5 moves (%d left)"
+msgstr "Использовать +5 ходов (осталось %d)"
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your chapters have been restored."
+msgstr "Купленные главы восстановлены."
+
+#: games/christmas-market/lua/purchases.lua
+msgid "Your purchase is awaiting approval."
+msgstr "Покупка ожидает подтверждения."
+
 #. TRANSLATORS: %s is a currency: Tokens, Treats or Materials
 #: games/christmas-market/lua/screens.lua
 #, lua-format
