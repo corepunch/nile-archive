@@ -262,8 +262,8 @@ release. The proposed German price is €0.99 for each product.
 
 Existing customers keep all chapters. The signed App Store transaction's
 original iOS build number distinguishes a paid download from a free one.
-Confirm the first free archive reports build 10000 or later, and that every
-previously released paid archive reports a build below 10000, before changing
+Confirm the first free archive reports build 9000 or later, and that every
+previously released paid archive reports a build below 9000, before changing
 the app price. Coordinate the pricing change with the release of version 1.1.0.
 
 In the iOS sandbox, reach wish 21 and check the Second Advent offer. After
