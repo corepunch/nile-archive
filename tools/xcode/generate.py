@@ -34,7 +34,7 @@ ENGINE_SOURCE_DIRS = {'haptic_platform': 'engine/src/platform', 'gamecenter_plat
 
 GAMES = {
     # home: the shorter name under the icon on the home screen, when name is too long for it.
-    'christmas-market': dict(name='Christmas at Bellmere', home='Bellmere', bundle='com.corepunch.christmasmarket', device='iphone', orientations=('Portrait', 'PortraitUpsideDown')),
+    'christmas-market': dict(name='Tinsel Fair', bundle='com.corepunch.tinselfair', device='iphone', orientations=('Portrait', 'PortraitUpsideDown')),
     # Preserve the published bundle identity so Emergency updates installed copies.
     'emergency': dict(name='Emergency', bundle='com.corepunch.volcano', device='ipad', orientations=('LandscapeLeft', 'LandscapeRight')),
     # device: the iOS target - 'ipad' (device family 2) or 'iphone' (family 1)

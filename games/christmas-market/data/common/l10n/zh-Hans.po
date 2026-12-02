@@ -875,21 +875,12 @@ msgid "ALL %d WINTER WISHES CAME TRUE."
 msgstr "全部 %d 个冬日心愿都实现了。"
 
 #: games/christmas-market/lua/game_config.lua
-msgid "AT BELLMERE"
-msgstr "在贝尔米尔"
-
-#: games/christmas-market/lua/game_config.lua
 msgid "Advent & Christmas"
 msgstr "将临期与圣诞"
 
 #: games/christmas-market/lua/game_config.lua
 msgid "Build your market"
 msgstr "建设你的集市"
-
-#. TRANSLATORS: the title screen reads CHRISTMAS / AT BELLMERE (Bellmere is the town)
-#: games/christmas-market/lua/game_config.lua
-msgid "CHRISTMAS"
-msgstr "圣诞节"
 
 #: games/christmas-market/lua/game_config.lua
 msgid "Christmas"
@@ -1010,6 +1001,11 @@ msgstr "第三将临期"
 #: games/christmas-market/lua/game_config.lua
 msgid "This Advent’s stalls are listed at the top left. Tap one that says Ready to build."
 msgstr "本将临期的摊位列在左上角。点击显示“可以建造”的那个。"
+
+#. TRANSLATORS: Keep the game brand Tinsel Fair in English.
+#: games/christmas-market/lua/game_config.lua
+msgid "Tinsel Fair"
+msgstr "Tinsel Fair"
 
 #: games/christmas-market/lua/game_config.lua
 msgid "To be continued"

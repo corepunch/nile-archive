@@ -77,7 +77,7 @@ def main():
     if not candidates:
         raise SystemExit('No installed iOS Simulator device available')
     groups = [('iPad', [('nile-archive', 'com.corepunch.nilearchive'), ('emergency', 'com.corepunch.volcano')]),
-              ('iPhone', [('relic-rush', 'com.corepunch.relicrush'), ('christmas-market', 'com.corepunch.christmasmarket')])]
+              ('iPhone', [('relic-rush', 'com.corepunch.relicrush'), ('christmas-market', 'com.corepunch.tinselfair')])]
     plan = []
     for family, games in groups:
         matching = [d for d in candidates if d['name'].startswith(family)]

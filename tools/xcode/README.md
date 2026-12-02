@@ -37,7 +37,7 @@ make ios-emergency DEVICE=<UDID> TEAM=<development-team-id>
 
 `tools/xcode/deploy.py` queries `xcrun devicectl` using JSON, excluding
 unavailable devices and simulators. It chooses the only available device in
-the game's target family. Christmas at Bellmere and Relic Rush target iPhone.
+the game's target family. Tinsel Fair and Relic Rush target iPhone.
 Nile Archive and Emergency target iPad. Missing or ambiguous
 selection stops before building and lists the matching names. `DEVICE` accepts
 an exact device name, hardware UDID, CoreDevice identifier or ECID.
@@ -90,8 +90,8 @@ and ES 3 on iOS. UIKit drives the iOS frame callback through
 and gestures use the platform API. Logical coordinates, letterboxing and
 Retina scaling are handled by the engine.
 
-A game's `home` name in `GAMES` (`generate.py`) replaces its full name under
-the icon: Christmas at Bellmere shows as Bellmere.
+A game's optional `home` name in `GAMES` (`generate.py`) sets the name under
+its Home Screen icon. By default, the icon uses the full app name.
 
 The `lua/` and `data/` folders are bundled as folder references and found via
 `axShareDirectory`. The engine's own Lua and default art are copied beside them

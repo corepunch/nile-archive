@@ -3,14 +3,14 @@
 -- field, lists replace.
 local l10n = require("l10n")
 local tr = l10n.tr
+-- TRANSLATORS: Keep the game brand Tinsel Fair in English.
+local title = tr("Tinsel Fair")
 
 return {
-    app = {title = "Christmas at Bellmere", id = "christmas-market", clear = "#09211F",
-        privacy_url = "https://github.com/corepunch/nile-archive/blob/main/docs/APP_PRIVACY.md",
-        app_store_id = "6830562867"},   -- Settings' link to the review form
+    app = {title = title, id = "tinsel-fair", clear = "#09211F",
+        privacy_url = "https://github.com/corepunch/nile-archive/blob/main/docs/APP_PRIVACY.md"},
     song = "song",   -- lua/song.lua, the looping soundtrack
-    -- TRANSLATORS: the title screen reads CHRISTMAS / AT BELLMERE (Bellmere is the town)
-    menu = {title = {tr("CHRISTMAS")}, title_em = 68, subtitle = tr("AT BELLMERE"), subtitle_em = 40, play = tr("PLAY"),
+    menu = {title = {l10n.upper(title)}, title_em = 58, play = tr("PLAY"),
         town = tr("VISIT MARKET"), continue_in_town = true},
     campaign_dialogue = true,
     epochs = {tr("First Advent"), tr("Second Advent"), tr("Third Advent"), tr("Fourth Advent"), tr("Christmas")},

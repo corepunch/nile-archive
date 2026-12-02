@@ -27,7 +27,7 @@
 "-Wno-deprecated-declarations",
 );
 "PRODUCT_NAME" = "christmas-market";
-"PRODUCT_BUNDLE_IDENTIFIER" = "com.corepunch.christmasmarket";
+"PRODUCT_BUNDLE_IDENTIFIER" = "com.corepunch.tinselfair";
 "MARKETING_VERSION" = "1.0";
 "CURRENT_PROJECT_VERSION" = "1";
 "ENABLE_HARDENED_RUNTIME" = "NO";
@@ -61,7 +61,7 @@
 "-Wno-deprecated-declarations",
 );
 "PRODUCT_NAME" = "christmas-market";
-"PRODUCT_BUNDLE_IDENTIFIER" = "com.corepunch.christmasmarket";
+"PRODUCT_BUNDLE_IDENTIFIER" = "com.corepunch.tinselfair";
 "MARKETING_VERSION" = "1.0";
 "CURRENT_PROJECT_VERSION" = "1";
 "ENABLE_HARDENED_RUNTIME" = "NO";

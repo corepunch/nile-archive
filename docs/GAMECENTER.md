@@ -101,7 +101,7 @@ capture with `--gamecenter-demo`.
 | Game | Leaderboard | Opened from |
 | --- | --- | --- |
 | Relic Rush | `stars` (expeditions cleared) | Settings |
-| Christmas at Bellmere | `stars` (winter wishes cleared) | Settings |
+| Tinsel Fair | `stars` (winter wishes cleared) | Settings |
 | Nile Archive | `influence` (campaign influence) | Chapter list |
 | Emergency | `rescue` (sum of the best district speed scores) | Menu |
 

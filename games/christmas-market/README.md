@@ -1,4 +1,4 @@
-# Christmas at Bellmere
+# Tinsel Fair
 
 From the repository root, `make -C games/christmas-market ios` builds, signs,
 installs and launches on a connected iPhone. The native iOS target is iPhone
@@ -182,7 +182,7 @@ see [docs/LOCALIZATION.md](../../docs/LOCALIZATION.md).
 ## Leaderboard
 
 The LEADERBOARD link in Settings opens the overall rankings by winter wishes cleared. The game
-updates the total when the player claims a first-clear reward. Use `com.corepunch.christmasmarket.stars`
+updates the total when the player claims a first-clear reward. Use `com.corepunch.tinselfair.stars`
 in [Game Center](../../docs/GAMECENTER.md) and capture the dialog with `--gamecenter-demo --dialog leaderboard`.
 
 | Settings | Merriest markets |
