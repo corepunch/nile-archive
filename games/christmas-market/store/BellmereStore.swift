@@ -3,12 +3,12 @@ import StoreKit
 import UIKit
 
 private let chapters = [
-    "com.corepunch.christmasmarket.advent2",
-    "com.corepunch.christmasmarket.advent3",
-    "com.corepunch.christmasmarket.advent4",
-    "com.corepunch.christmasmarket.christmas"
+    "com.corepunch.christmasmarket.free.advent2",
+    "com.corepunch.christmasmarket.free.advent3",
+    "com.corepunch.christmasmarket.free.advent4",
+    "com.corepunch.christmasmarket.free.christmas"
 ]
-private let movesProduct = "com.corepunch.christmasmarket.moves-pack"
+private let movesProduct = "com.corepunch.christmasmarket.free.moves-pack"
 private let products = chapters + [movesProduct]
 private let movesPerPack = 3
 
@@ -22,7 +22,6 @@ private final class BellmereStore {
 
     private let lock = NSLock()
     private var owned = Set<String>()
-    private var legacy = false
     private var cachedStock: Stock?
     private var updates: Task<Void, Never>?
     private var busy = false
@@ -76,13 +75,12 @@ private final class BellmereStore {
     func owns(_ product: String) -> Bool {
         lock.lock()
         defer { lock.unlock() }
-        return legacy || owned.contains(product)
+        return owned.contains(product)
     }
 
-    private func replaceEntitlements(_ products: Set<String>, legacy: Bool?) {
+    private func replaceEntitlements(_ products: Set<String>) {
         lock.lock()
         owned = products
-        if let legacy { self.legacy = legacy }
         lock.unlock()
     }
 
@@ -108,19 +106,13 @@ private final class BellmereStore {
 
     @MainActor
     func refresh() async {
-        var previousOwner: Bool?
-        if case .verified(let app) = try? await AppTransaction.shared {
-            // iOS reports the original build number. Test purchases use ordinary StoreKit products.
-            previousOwner = app.environment == .production &&
-                app.originalAppVersion.compare("9000", options: .numeric) == .orderedAscending
-        }
         var active = Set<String>()
         for await result in Transaction.currentEntitlements {
             if case .verified(let transaction) = result, chapters.contains(transaction.productID) {
                 active.insert(transaction.productID)
             }
         }
-        replaceEntitlements(active, legacy: previousOwner)
+        replaceEntitlements(active)
     }
 
     @MainActor

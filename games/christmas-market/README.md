@@ -256,17 +256,18 @@ release. The proposed German price is €0.99 for each product.
 
 | Product | Type | Product ID |
 | --- | --- | --- |
-| Second Advent | Non-consumable | `com.corepunch.christmasmarket.advent2` |
-| Third Advent | Non-consumable | `com.corepunch.christmasmarket.advent3` |
-| Fourth Advent | Non-consumable | `com.corepunch.christmasmarket.advent4` |
-| Christmas | Non-consumable | `com.corepunch.christmasmarket.christmas` |
-| Three Move Boosters | Consumable | `com.corepunch.christmasmarket.moves-pack` |
+| Second Advent | Non-consumable | `com.corepunch.christmasmarket.free.advent2` |
+| Third Advent | Non-consumable | `com.corepunch.christmasmarket.free.advent3` |
+| Fourth Advent | Non-consumable | `com.corepunch.christmasmarket.free.advent4` |
+| Christmas | Non-consumable | `com.corepunch.christmasmarket.free.christmas` |
+| Three Move Boosters | Consumable | `com.corepunch.christmasmarket.free.moves-pack` |
 
-Existing customers keep all chapters. The signed App Store transaction's
-original iOS build number distinguishes a paid download from a free one.
-Confirm the first free archive reports build 9000 or later, and that every
-previously released paid archive reports a build below 9000, before changing
-the app price. Coordinate the pricing change with the release of version 1.1.0.
+Create a new free iOS app record for `com.corepunch.christmasmarket.free`
+and attach the products to version 1.0.0. Enable Game Center for the new app
+and configure the leaderboard above. The existing paid app has its own
+installation, saves and storefront. Purchases for the free app are tied to
+its own record. Once Apple assigns the new numeric ID, set `app.app_store_id`
+in `lua/game_config.lua` to enable the Settings link to its review form.
 
 In the iOS sandbox, reach wish 21 and check the Second Advent offer. After
 buying it, check that the next chapter still requires its own purchase.
